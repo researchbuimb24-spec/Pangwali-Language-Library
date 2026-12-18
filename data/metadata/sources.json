@@ -1,0 +1,114 @@
+{
+  "sources": [
+    {
+      "id": "SRC-LSI-1916",
+      "title": "Linguistic Survey of India, Vol. IX, Part IV: Specimens of the Pahari Languages and Gujuri",
+      "author": "George Abraham Grierson",
+      "year": 1916,
+      "publisher": "Superintendent Government Printing, India (Calcutta)",
+      "url": "https://archive.org/details/1916LinguisticSurveyOfIndiaVol9Part4PahariLanguagesByGriersonS",
+      "license": "Public Domain",
+      "redistributable": true,
+      "notes": "Historical survey documenting Pangwali under Chamba group of Western Pahari, including comparative grammar notes and Parable of the Prodigal Son specimen."
+    },
+    {
+      "id": "SRC-BAILEY-1908",
+      "title": "The Languages of the Northern Himalayas: Being Studies in the Grammar of Twenty-Six Himalayan Dialects",
+      "author": "Thomas Grahame Bailey",
+      "year": 1908,
+      "publisher": "Royal Asiatic Society",
+      "url": "https://archive.org/details/languagesofnorth00bail",
+      "license": "Public Domain",
+      "redistributable": true,
+      "notes": "Early comparative grammatical sketches and vocabularies of northern Himalayan dialects including Chamba/Pangi area."
+    },
+    {
+      "id": "SRC-NAYAK-2011",
+      "title": "Introductory Pangwali Grammar (प्रारंभिक पंगवाड़ी व्याकरण)",
+      "author": "Binaya Sundar Nayak",
+      "year": 2011,
+      "publisher": "Pangi language documentation initiative",
+      "url": "https://pangi.in",
+      "license": "All Rights Reserved (Reference Citation Only)",
+      "redistributable": false,
+      "notes": "First dedicated introductory grammar of Pangwali, focused primarily on the Killari dialect using an inductive approach in Hindi."
+    },
+    {
+      "id": "SRC-WIKT-SWADESH",
+      "title": "Appendix:Pangwali Swadesh list and Appendix:Pahari Swadesh lists",
+      "author": "Wiktionary Contributors",
+      "year": 2026,
+      "publisher": "Wikimedia Foundation (English Wiktionary)",
+      "url": "https://en.wiktionary.org/wiki/Appendix:Pangwali_Swadesh_list",
+      "license": "CC BY-SA 4.0",
+      "redistributable": true,
+      "notes": "Verified lexical entries for core Swadesh concepts in Devanagari and IAST/romanized transliteration."
+    },
+    {
+      "id": "SRC-WIKI-PANGWALI",
+      "title": "Pangwali language",
+      "author": "Wikipedia Contributors",
+      "year": 2026,
+      "publisher": "Wikimedia Foundation (English Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Pangwali_language",
+      "license": "CC BY-SA 4.0",
+      "redistributable": true,
+      "notes": "Linguistic overview, ISO 639-3 (pgg), 2011 census demographics, Takri/Devanagari script forms, phonology inventory, fossilized vowel harmony, and nominal case markers."
+    },
+    {
+      "id": "SRC-MANIHELU",
+      "title": "Manihelu (मणिहेलु - Precious Gems): Pangwali Idioms and Proverbs",
+      "author": "Pangi Cultural & Language Documentation Project",
+      "year": null,
+      "publisher": "pangi.in",
+      "url": "https://pangi.in",
+      "license": "External Reference / Community Copyright",
+      "redistributable": false,
+      "notes": "Published booklet of Pangwali idioms and proverbs; short attested examples cited with attribution."
+    },
+    {
+      "id": "SRC-TUBARI",
+      "title": "Tubari Monthly Magazine (2011-2021)",
+      "author": "Pangi Community Contributors",
+      "year": 2011,
+      "publisher": "pangi.in",
+      "url": "https://pangi.in",
+      "license": "External Reference / Community Copyright",
+      "redistributable": false,
+      "notes": "Pangwali monthly periodical containing stories, health notes, jokes, and local news; cataloged as external bibliographic reference."
+    },
+    {
+      "id": "SRC-BAUE-PYAR",
+      "title": "Baue Pyar (Father's Love)",
+      "author": "Pangi Community Contributors",
+      "year": null,
+      "publisher": "pangi.in",
+      "url": "https://pangi.in",
+      "license": "External Reference / Community Copyright",
+      "redistributable": false,
+      "notes": "Published Pangwali short story collection; cataloged as external bibliographic reference."
+    },
+    {
+      "id": "SRC-PANGI-IN",
+      "title": "Pangi Valley Cultural & Language Preservation Portal (pangi.in) & Regional Pangwali Folk Releases",
+      "author": "Pangi Cultural Contributors & Regional Folk Artists",
+      "year": null,
+      "publisher": "pangi.in / regional cultural archives",
+      "url": "https://pangi.in",
+      "license": "External Reference / Artist & Community Copyright",
+      "redistributable": false,
+      "notes": "Regional cultural portal and documented Pangwali folk song titles/performer attributions; full lyrics are not redistributed without permission."
+    },
+    {
+      "id": "SRC-KEEKLI-JUKARU",
+      "title": "Jukaru Festival and Cultural Traditions of Pangi Valley",
+      "author": "Keekli Cultural Feature",
+      "year": null,
+      "publisher": "keekli.in",
+      "url": "https://keekli.in",
+      "license": "External Reference (Factual Cultural Metadata)",
+      "redistributable": false,
+      "notes": "Cultural documentation of Pangi's 10-12 day Jukaru winter festival, Silah house cleaning, Baliraja worship, and social Padid visits."
+    }
+  ]
+}

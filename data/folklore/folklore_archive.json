@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "collection": "Pangwali Folklore & Oral Sayings",
+    "language": "Pangwali (pgg)"
+  },
+  "entries": [
+    {
+      "id": "FOLK-0001",
+      "type": "proverb",
+      "pangwali_text": "टन बइ लेउड़, खा कुतरे जंघ",
+      "romanization": "ṭan bai leuṛ, khā kutre jaṅgh",
+      "english_meaning": "Traditional Manihelu proverb/idiom depicting unexpected or ironic consequences (involving a dog biting the thigh).",
+      "cultural_context": "Compiled in the Manihelu ('Precious Gems') idiom booklet as a colloquial expression in Pangwali discourse.",
+      "dialect": ["general"],
+      "source": ["SRC-MANIHELU"],
+      "verification_status": "verified",
+      "license": "Attribution / Short Academic Citation"
+    },
+    {
+      "id": "FOLK-0002",
+      "type": "proverb",
+      "pangwali_text": "चोरे मन खदेड़ा",
+      "romanization": "core man khadeṛā",
+      "english_meaning": "Traditional Manihelu saying referring to driving away or exposing the thoughts/intentions of thieves or a guilty conscience.",
+      "cultural_context": "Compiled in the Manihelu ('Precious Gems') idiom booklet.",
+      "dialect": ["general"],
+      "source": ["SRC-MANIHELU"],
+      "verification_status": "verified",
+      "license": "Attribution / Short Academic Citation"
+    }
+  ]
+}

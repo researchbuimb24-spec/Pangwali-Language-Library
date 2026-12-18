@@ -1,0 +1,65 @@
+{
+  "metadata": {
+    "collection": "Pangwali Daily Conversation & Expression Corpus",
+    "language": "Pangwali (pgg)",
+    "field_collection_note": "Standardized multi-turn textbook dialogues in Pangwali are not widely published in open verifiable corpora. Only documented expressions and cultural discourse idioms are recorded as verified; everyday dialogue domains remain open for native-speaker field recording."
+  },
+  "supported_domains": [
+    "greetings",
+    "introductions",
+    "family_conversations",
+    "everyday_questions",
+    "shopping",
+    "food_and_hospitality",
+    "directions",
+    "travel",
+    "education",
+    "social_interaction",
+    "festivals",
+    "weather",
+    "work_and_occupations"
+  ],
+  "records": [
+    {
+      "id": "CONV-0001",
+      "domain": "festivals",
+      "pangwali_expression": "टन बइ लेउड़, खा कुतरे जंघ",
+      "romanization": "ṭan bai leuṛ, khā kutre jaṅgh",
+      "english_meaning": "Colloquial proverb expressing ironic or unexpected consequences.",
+      "hindi_meaning": "",
+      "urdu_meaning": "",
+      "context_of_use": "Conversational idiom used to comment on ironic or foolish situations in daily discourse.",
+      "dialect": "general",
+      "register": "informal_proverbial",
+      "source": ["SRC-MANIHELU"],
+      "verification_status": "verified"
+    },
+    {
+      "id": "CONV-0002",
+      "domain": "social_interaction",
+      "pangwali_expression": "चोरे मन खदेड़ा",
+      "romanization": "core man khadeṛā",
+      "english_meaning": "Proverbial remark about exposing or driving away the thoughts of thieves / a guilty conscience.",
+      "hindi_meaning": "",
+      "urdu_meaning": "",
+      "context_of_use": "Conversational idiom used when discussing mistrust, guilt, or deflection.",
+      "dialect": "general",
+      "register": "informal_proverbial",
+      "source": ["SRC-MANIHELU"],
+      "verification_status": "verified"
+    }
+  ],
+  "pending_field_collection_domains": [
+    "greetings",
+    "introductions",
+    "family_conversations",
+    "everyday_questions",
+    "shopping",
+    "food_and_hospitality",
+    "directions",
+    "travel",
+    "education",
+    "weather",
+    "work_and_occupations"
+  ]
+}

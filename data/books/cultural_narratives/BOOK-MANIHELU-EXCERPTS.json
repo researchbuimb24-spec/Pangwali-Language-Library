@@ -1,0 +1,51 @@
+{
+  "book_id": "BOOK-MANIHELU-EXCERPTS",
+  "title": "Manihelu (मणिहेलु) — Verified Cited Idiom Excerpts",
+  "completeness": "excerpt_only",
+  "work_type": "cited_excerpts",
+  "source": ["SRC-MANIHELU"],
+  "license": "Attribution / Short Academic Citation",
+  "verification_status": "verified",
+  "chapters": [
+    {
+      "chapter_number": 1,
+      "title": "Attested Proverbs and Idioms (Cited Examples)",
+      "sections": [
+        {
+          "section_id": "SEC-1.1",
+          "title": "Proverbs from Manihelu",
+          "pages": [
+            {
+              "page_number": 1,
+              "paragraphs": [
+                {
+                  "paragraph_id": "PARA-1",
+                  "verses": [
+                    {
+                      "verse_number": 1,
+                      "pangwali_text": "टन बइ लेउड़, खा कुतरे जंघ",
+                      "transliteration": "ṭan bai leuṛ, khā kutre jaṅgh",
+                      "english_translation": "Traditional proverb about unexpected or ironic consequences (cited in Manihelu; literal elements include 'dog biting the thigh').",
+                      "hindi_translation": "",
+                      "urdu_translation": "",
+                      "notes": "Cited verbatim from pangi.in Manihelu summary; full literal word-by-word gloss awaits native-speaker annotation."
+                    },
+                    {
+                      "verse_number": 2,
+                      "pangwali_text": "चोरे मन खदेड़ा",
+                      "transliteration": "core man khadeṛā",
+                      "english_translation": "Traditional saying referring to driving away or exposing the intentions of thieves / a guilty conscience.",
+                      "hindi_translation": "",
+                      "urdu_translation": "",
+                      "notes": "Cited verbatim from pangi.in Manihelu summary."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

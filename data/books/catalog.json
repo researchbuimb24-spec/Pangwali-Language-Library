@@ -1,0 +1,117 @@
+{
+  "metadata": {
+    "collection": "Pangwali Digital Book & Document Catalog",
+    "language": "Pangwali (pgg)",
+    "integrity_policy": "Books without open-licensed full text are cataloged as external bibliographic references only. Excerpt files are explicitly labeled completeness='excerpt_only' and never presented as complete original books."
+  },
+  "books": [
+    {
+      "book_id": "BOOK-MANIHELU-EXCERPTS",
+      "title": "Manihelu (मणिहेलु) — Verified Cited Idiom Excerpts",
+      "author_or_storyteller": "Pangi Cultural & Language Documentation Project",
+      "original_language": "Pangwali (pgg)",
+      "dialect": "general",
+      "category": "cultural_narratives",
+      "work_type": "cited_excerpts",
+      "completeness": "excerpt_only",
+      "has_local_text": true,
+      "file_path": "books/cultural_narratives/BOOK-MANIHELU-EXCERPTS.json",
+      "original_script": "Devanagari",
+      "source": ["SRC-MANIHELU"],
+      "license": "Attribution / Short Academic Citation",
+      "verification_status": "verified",
+      "publication_info": {
+        "publisher": "pangi.in",
+        "url": "https://pangi.in"
+      },
+      "sha256_checksum": "cedd7064267fa3e629ce248674b8f120e74c4451c8e9b708c8c5a3984dc52965"
+    },
+    {
+      "book_id": "BOOK-NAYAK-2011",
+      "title": "Introductory Pangwali Grammar (प्रारंभिक पंगवाड़ी व्याकरण)",
+      "author_or_storyteller": "Binaya Sundar Nayak",
+      "original_language": "Hindi / Pangwali (pgg)",
+      "dialect": "killar",
+      "category": "historical_texts",
+      "work_type": "grammar_reference",
+      "completeness": "metadata_only",
+      "has_local_text": false,
+      "file_path": null,
+      "original_script": "Devanagari",
+      "source": ["SRC-NAYAK-2011"],
+      "license": "All Rights Reserved (External Reference)",
+      "verification_status": "verified",
+      "publication_info": {
+        "year": 2011,
+        "publisher": "Pangi language documentation initiative",
+        "url": "https://pangi.in"
+      },
+      "sha256_checksum": null
+    },
+    {
+      "book_id": "BOOK-BAUE-PYAR",
+      "title": "Baue Pyar (Father's Love)",
+      "author_or_storyteller": "Pangi Community Contributors",
+      "original_language": "Pangwali (pgg)",
+      "dialect": "general",
+      "category": "modern_literature",
+      "work_type": "original_story_collection",
+      "completeness": "metadata_only",
+      "has_local_text": false,
+      "file_path": null,
+      "original_script": "Devanagari",
+      "source": ["SRC-BAUE-PYAR"],
+      "license": "External Reference / Community Copyright",
+      "verification_status": "verified",
+      "publication_info": {
+        "publisher": "pangi.in",
+        "url": "https://pangi.in"
+      },
+      "sha256_checksum": null
+    },
+    {
+      "book_id": "BOOK-TUBARI",
+      "title": "Tubari Monthly Magazine (2011-2021 Archive)",
+      "author_or_storyteller": "Pangi Community Contributors",
+      "original_language": "Pangwali (pgg)",
+      "dialect": "general",
+      "category": "modern_literature",
+      "work_type": "periodical",
+      "completeness": "metadata_only",
+      "has_local_text": false,
+      "file_path": null,
+      "original_script": "Devanagari",
+      "source": ["SRC-TUBARI"],
+      "license": "External Reference / Community Copyright",
+      "verification_status": "verified",
+      "publication_info": {
+        "year": 2011,
+        "publisher": "pangi.in",
+        "url": "https://pangi.in"
+      },
+      "sha256_checksum": null
+    },
+    {
+      "book_id": "BOOK-LSI-1916-PANGWALI",
+      "title": "Linguistic Survey of India, Vol. IX, Part IV (Pangwali Grammar & Specimen)",
+      "author_or_storyteller": "Sir George Abraham Grierson",
+      "original_language": "English / Pangwali (pgg)",
+      "dialect": "general",
+      "category": "historical_texts",
+      "work_type": "comparative_survey_and_translation_specimen",
+      "completeness": "metadata_only",
+      "has_local_text": false,
+      "file_path": null,
+      "original_script": "Roman",
+      "source": ["SRC-LSI-1916"],
+      "license": "Public Domain",
+      "verification_status": "verified",
+      "publication_info": {
+        "year": 1916,
+        "publisher": "Superintendent Government Printing, Calcutta",
+        "url": "https://archive.org/details/1916LinguisticSurveyOfIndiaVol9Part4PahariLanguagesByGriersonS"
+      },
+      "sha256_checksum": null
+    }
+  ]
+}

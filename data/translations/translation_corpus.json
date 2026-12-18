@@ -1,0 +1,69 @@
+{
+  "metadata": {
+    "collection": "Pangwali Verified Translation Corpus",
+    "language_pairs": [
+      "pangwali <-> english",
+      "pangwali <-> hindi",
+      "pangwali <-> urdu"
+    ],
+    "integrity_note": "Only attested phrase/proverb translations and verified dictionary pairs are marked verified. Automatically generated translations are never stored as verified human translations."
+  },
+  "records": [
+    {
+      "id": "TRANS-0001",
+      "source_language": "pangwali",
+      "target_language": "english",
+      "source_text": "टन बइ लेउड़, खा कुतरे जंघ",
+      "romanization": "ṭan bai leuṛ, khā kutre jaṅgh",
+      "target_text": "Traditional Manihelu proverb depicting ironic or unexpected consequences (literal elements include 'dog biting the thigh').",
+      "level": "phrase_proverb",
+      "context": "Manihelu proverb",
+      "dialect": "general",
+      "contributor": "PangwaliLang Research Compilation",
+      "source": ["SRC-MANIHELU"],
+      "verification_status": "verified"
+    },
+    {
+      "id": "TRANS-0002",
+      "source_language": "pangwali",
+      "target_language": "english",
+      "source_text": "चोरे मन खदेड़ा",
+      "romanization": "core man khadeṛā",
+      "target_text": "Driving away or exposing the intentions of thieves / a guilty conscience.",
+      "level": "phrase_proverb",
+      "context": "Manihelu proverb",
+      "dialect": "general",
+      "contributor": "PangwaliLang Research Compilation",
+      "source": ["SRC-MANIHELU"],
+      "verification_status": "verified"
+    },
+    {
+      "id": "TRANS-0003",
+      "source_language": "pangwali",
+      "target_language": "english",
+      "source_text": "मणिहेलु",
+      "romanization": "maṇihelu",
+      "target_text": "Precious gems / precious jewels",
+      "level": "lexical",
+      "context": "Title and metaphor for Pangwali idioms",
+      "dialect": "general",
+      "contributor": "PangwaliLang Research Compilation",
+      "source": ["SRC-MANIHELU"],
+      "verification_status": "verified"
+    },
+    {
+      "id": "TRANS-0004",
+      "source_language": "pangwali",
+      "target_language": "hindi",
+      "source_text": "पंगवाड़ी",
+      "romanization": "pangwāṛī",
+      "target_text": "पंगवाड़ी",
+      "level": "lexical",
+      "context": "Language autonym",
+      "dialect": "general",
+      "contributor": "PangwaliLang Research Compilation",
+      "source": ["SRC-WIKI-PANGWALI"],
+      "verification_status": "verified"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "corpus_name": "PangwaliLang Verified Research Corpus",
+  "language": "Pangwali (pgg)",
+  "counting_policy": "Headwords, meanings, variants, idioms, books, songs, and corpus tokens are reported separately and never conflated into a single inflated vocabulary count."
+}

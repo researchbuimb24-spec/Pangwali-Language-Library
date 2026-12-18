@@ -1,0 +1,135 @@
+{
+  "metadata": {
+    "language": "Pangwali (pgg)",
+    "integrity_note": "Rules below are strictly derived from verified linguistic sources (Wikipedia Pangwali phonology/grammar summary, Wiktionary Pangwali Swadesh list, and Nayak 2011 structural overview). Unverified conjugation tables are explicitly marked as incomplete rather than synthesized."
+  },
+  "rules": [
+    {
+      "rule_id": "GRAM-PHON-CONS",
+      "domain": "phonetics_and_phonology",
+      "topic": "Consonants",
+      "summary": "Pangwali consonants span bilabial, dental, alveolar, postalveolar, retroflex, palatal, velar, and glottal places of articulation, contrasting voiceless unaspirated and aspirated stops alongside nasals, fricatives, and flaps.",
+      "attested_inventory": {
+        "stops_and_affricates": ["/p/", "/pʰ/", "/t̪/", "/t̪ʰ/", "/ʈ/", "/ʈʰ/", "/t͡ʃ/", "/t͡ʃʰ/", "/k/", "/kʰ/"],
+        "nasals": ["/m/", "/n/"],
+        "fricatives": ["/s/", "/ʃ/", "/h/"],
+        "flaps_taps": ["/ɾ/", "/ɽ/"]
+      },
+      "examples": [
+        {"pangwali": "पल्लण", "romanization": "pallaṇ", "note": "Bilabial stop /p/ and retroflex nasal /ɳ/"},
+        {"pangwali": "ठनु", "romanization": "ṭhanu", "note": "Aspirated retroflex stop /ʈʰ/"}
+      ],
+      "completeness": "partial_verified",
+      "source": ["SRC-WIKI-PANGWALI", "SRC-WIKT-SWADESH"],
+      "verification_status": "verified"
+    },
+    {
+      "rule_id": "GRAM-PHON-VOWEL",
+      "domain": "phonetics_and_phonology",
+      "topic": "Vowels and Fossilized Vowel Harmony",
+      "summary": "Pangwali distinguishes oral and nasalized vowels across front, central, and back heights and exhibits a fossilized vowel harmony system (resembling Kashmiri areal features) where historical conditioning suffix vowels dropped after altering root vowels.",
+      "attested_inventory": {
+        "front": ["/i/", "/iː/", "/ĩ/", "/ĩː/", "/ɛ/", "/ɛː/"],
+        "central": ["/ɘ/", "/ɘː/", "/ɘ̃/", "/ɐ/", "/ɐː/", "/ɐ̃ː/", "/a/", "/aː/"],
+        "back": ["/u/", "/uː/", "/ũ/", "/ũː/", "/o/", "/oː/"]
+      },
+      "examples": [
+        {"pangwali": "पोणि / पाणि", "romanization": "poṇi / pāṇi", "note": "Water; variation in rounded/unrounded vowel quality"}
+      ],
+      "completeness": "verified_overview",
+      "source": ["SRC-WIKI-PANGWALI"],
+      "verification_status": "verified"
+    },
+    {
+      "rule_id": "GRAM-MORPH-NOUN",
+      "domain": "nouns_gender_number",
+      "topic": "Nouns, Gender, and Number",
+      "summary": "Pangwali nouns distinguish two grammatical genders (masculine and feminine) and two numbers (singular and plural), inflecting across direct/nominative and oblique forms before postpositions.",
+      "examples": [
+        {"pangwali": "गाभुर", "romanization": "gābhur", "note": "Child (noun)"},
+        {"pangwali": "बुट्टा", "romanization": "buṭṭā", "note": "Tree (noun)"}
+      ],
+      "completeness": "structural_overview",
+      "source": ["SRC-WIKI-PANGWALI", "SRC-NAYAK-2011"],
+      "verification_status": "verified"
+    },
+    {
+      "rule_id": "GRAM-MORPH-CASE",
+      "domain": "postpositions_and_cases",
+      "topic": "Case Markers and Postpositions",
+      "summary": "Grammatical relations in Pangwali are marked using postpositions and case suffixes attached after nouns.",
+      "paradigm": {
+        "instrumental": [
+          {"devanagari": "बइ", "romanization": "bai"},
+          {"devanagari": "जुए", "romanization": "juē"},
+          {"devanagari": "बलि", "romanization": "bali"}
+        ],
+        "dative": [
+          {"devanagari": "जे", "romanization": "jē"}
+        ],
+        "ablative": [
+          {"devanagari": "केआं", "romanization": "kēāṃ"},
+          {"devanagari": "पुटा", "romanization": "puṭā"},
+          {"devanagari": "बुटा", "romanization": "buṭā"},
+          {"devanagari": "-ए", "romanization": "-ē"}
+        ],
+        "genitive": [
+          {"devanagari": "-ए", "romanization": "-ē"}
+        ]
+      },
+      "examples": [
+        {"pangwali": "टन बइ लेउड़", "romanization": "ṭan bai leuṛ", "note": "Illustrates instrumental/postpositional particle बइ (bai) in attested Manihelu proverb"}
+      ],
+      "completeness": "verified_partial_paradigm",
+      "source": ["SRC-WIKI-PANGWALI", "SRC-MANIHELU"],
+      "verification_status": "verified"
+    },
+    {
+      "rule_id": "GRAM-MORPH-PRON",
+      "domain": "pronouns",
+      "topic": "Personal Pronouns",
+      "summary": "Pangwali personal pronouns distinguish person, number, and oblique forms; attested basic pronouns include 1sg, 2sg, and 1pl.",
+      "paradigm": {
+        "1sg": {"romanization": "ma͠i", "meaning": "I"},
+        "2sg": {"romanization": "tū̃", "meaning": "you (singular)"},
+        "1pl": {"romanization": "as", "meaning": "we"}
+      },
+      "examples": [
+        {"pangwali": "ma͠i", "romanization": "ma͠i", "note": "1st person singular pronoun"},
+        {"pangwali": "as", "romanization": "as", "note": "1st person plural pronoun"}
+      ],
+      "completeness": "partial_paradigm",
+      "source": ["SRC-WIKT-SWADESH", "SRC-NAYAK-2011"],
+      "verification_status": "verified"
+    },
+    {
+      "rule_id": "GRAM-MORPH-VERB",
+      "domain": "verbs_tense_aspect_mood",
+      "topic": "Verb Stems and Inflectional Categories",
+      "summary": "Pangwali verbs inflect for person, number, gender, tense (past, present, future), aspect, and mood, using auxiliary and participial constructions with dialectal variation across Killar, Sach, Purthi, and Dharwasi.",
+      "attested_stems": [
+        {"devanagari": "खा", "romanization": "khā", "meaning": "eat"},
+        {"devanagari": "पी", "romanization": "pī", "meaning": "drink"},
+        {"devanagari": "उंघ", "romanization": "uṅgh", "meaning": "sleep"},
+        {"devanagari": "मर", "romanization": "mar", "meaning": "die"},
+        {"devanagari": "ए / अइ / आ", "romanization": "e / ai / ā", "meaning": "come"}
+      ],
+      "examples": [
+        {"pangwali": "खा कुतरे जंघ", "romanization": "khā kutre jaṅgh", "note": "Attested Manihelu clause containing verb stem खा (khā)"}
+      ],
+      "completeness": "structural_overview_pending_full_conjugations",
+      "source": ["SRC-WIKT-SWADESH", "SRC-NAYAK-2011", "SRC-MANIHELU"],
+      "verification_status": "verified"
+    },
+    {
+      "rule_id": "GRAM-SYN-SOV",
+      "domain": "sentence_structure_syntax",
+      "topic": "Subject-Object-Verb Word Order",
+      "summary": "Pangwali follows canonical Indo-Aryan Subject-Object-Verb (SOV) word order with postpositional noun phrases and pre-nominal modifiers.",
+      "examples": [],
+      "completeness": "structural_overview",
+      "source": ["SRC-NAYAK-2011"],
+      "verification_status": "verified"
+    }
+  ]
+}

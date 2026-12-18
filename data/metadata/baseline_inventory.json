@@ -1,0 +1,33 @@
+{
+  "project": "PangwaliLang",
+  "language": {
+    "name": "Pangwali",
+    "autonyms": {
+      "devanagari": "पंगवाड़ी",
+      "takri": "𑚞𑚫𑚌𑚦𑚭𑚪𑚯",
+      "roman": "Pangwāḷī / Pangwali"
+    },
+    "iso_639_3": "pgg",
+    "classification": "Indo-European > Indo-Iranian > Indo-Aryan > Northern Zone > Western Pahari",
+    "region": "Pangi Valley, Chamba District, Himachal Pradesh, India (and adjacent Paddar area, J&K)"
+  },
+  "audit_date": "2026-12-18",
+  "repository_state_at_audit": "empty_new_repository",
+  "preexisting_counts": {
+    "vocabulary_entries": 0,
+    "books": 0,
+    "literature_works": 0,
+    "folk_stories": 0,
+    "traditional_songs": 0,
+    "conversations": 0,
+    "grammar_rules": 0,
+    "dialects": 0,
+    "translations": 0,
+    "cultural_entries": 0
+  },
+  "known_source_gaps": [
+    "Full open-licensed text of contemporary Pangwali books (e.g., Baue Pyar, Manihelu, Tubari issues) is not publicly available under a redistributable open license; cataloged via external bibliographic references.",
+    "Full open-licensed lyrics and audio transcriptions of traditional Pangwali songs (Ghurai, Natti, wedding, seasonal) require native-speaker field collection and performer permission.",
+    "Comprehensive multi-dialect field wordlists distinguishing Killar, Sach, Purthi, and Dharwasi lexical variants require ongoing native-speaker verification."
+  ]
+}

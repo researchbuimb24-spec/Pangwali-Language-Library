@@ -1,0 +1,124 @@
+{
+  "metadata": {
+    "collection": "Pangwali Traditional Music & Oral Heritage Archive",
+    "language": "Pangwali (pgg)",
+    "authenticity_policy": "No lyrics are fabricated or reconstructed. Documented song titles, performers, and genres are cataloged with metadata; full lyric text requires verified transcription and performer/publisher permission."
+  },
+  "traditions": [
+    {
+      "tradition_id": "TRAD-GHURAI",
+      "name": "Ghurai",
+      "category": "festival_and_folk_song",
+      "context": "Traditional Pangwali folk singing performed prominently during winter festivals such as Jukaru and community gatherings.",
+      "source": ["SRC-KEEKLI-JUKARU", "SRC-PANGI-IN"]
+    },
+    {
+      "tradition_id": "TRAD-NATTI",
+      "name": "Pangwali Natti",
+      "category": "dance_and_folk_song",
+      "context": "Traditional circle dance songs where community members hold hands and move rhythmically to mountain beats.",
+      "source": ["SRC-KEEKLI-JUKARU", "SRC-PANGI-IN"]
+    },
+    {
+      "tradition_id": "TRAD-JUKARU",
+      "name": "Jukaru / Zukaroo Festival Songs",
+      "category": "seasonal_and_festival_song",
+      "context": "Winter festival songs celebrating community brotherhood, Baliraja traditions, and valley life during February snowfall.",
+      "source": ["SRC-KEEKLI-JUKARU"]
+    },
+    {
+      "tradition_id": "TRAD-JATRA",
+      "name": "Jatra & Deity Praise Songs",
+      "category": "devotional_song",
+      "context": "Devotional folk songs praising local deities such as Mindhal Mata and celebrating regional fairs like Devikothi Jatra.",
+      "source": ["SRC-PANGI-IN"]
+    }
+  ],
+  "songs": [
+    {
+      "song_id": "SONG-0001",
+      "original_title": "Dup Lagi Saare Sural",
+      "original_lyrics": "",
+      "script": "Devanagari / Oral",
+      "transcription": "",
+      "translation": "",
+      "song_category": "folk_song",
+      "tradition": "Pangwali Folk",
+      "dialect": ["general"],
+      "performer_or_contributor": "Jeewan Thakur Pangwal",
+      "collection_location": "Pangi Valley, Chamba, Himachal Pradesh",
+      "recording_metadata": {"format": "published_regional_audio_video", "lyrics_status": "metadata_only_pending_transcription"},
+      "source": ["SRC-PANGI-IN"],
+      "license": "Performer / Publisher Copyright (Metadata Cataloged Only)",
+      "verification_status": "needs_review"
+    },
+    {
+      "song_id": "SONG-0002",
+      "original_title": "Pangi Paki Thangi",
+      "original_lyrics": "",
+      "script": "Devanagari / Oral",
+      "transcription": "",
+      "translation": "",
+      "song_category": "folk_song",
+      "tradition": "Pangwali Folk",
+      "dialect": ["general"],
+      "performer_or_contributor": "Sunil Rana",
+      "collection_location": "Pangi Valley, Chamba, Himachal Pradesh",
+      "recording_metadata": {"format": "published_regional_audio_video", "lyrics_status": "metadata_only_pending_transcription"},
+      "source": ["SRC-PANGI-IN"],
+      "license": "Performer / Publisher Copyright (Metadata Cataloged Only)",
+      "verification_status": "needs_review"
+    },
+    {
+      "song_id": "SONG-0003",
+      "original_title": "Pangi Killara Ri Shera Shiviye",
+      "original_lyrics": "",
+      "script": "Devanagari / Oral",
+      "transcription": "",
+      "translation": "",
+      "song_category": "regional_folk_song",
+      "tradition": "Pangwali Folk",
+      "dialect": ["killar"],
+      "performer_or_contributor": "Sunil Rana",
+      "collection_location": "Killar, Pangi Valley, Chamba, Himachal Pradesh",
+      "recording_metadata": {"format": "published_regional_audio_video", "lyrics_status": "metadata_only_pending_transcription"},
+      "source": ["SRC-PANGI-IN"],
+      "license": "Performer / Publisher Copyright (Metadata Cataloged Only)",
+      "verification_status": "needs_review"
+    },
+    {
+      "song_id": "SONG-0004",
+      "original_title": "Phula Phulde Baro Bar",
+      "original_lyrics": "",
+      "script": "Devanagari / Oral",
+      "transcription": "",
+      "translation": "",
+      "song_category": "folk_song",
+      "tradition": "Pangwali Folk",
+      "dialect": ["general"],
+      "performer_or_contributor": "Bhagi Chand Thakur",
+      "collection_location": "Pangi Valley, Chamba, Himachal Pradesh",
+      "recording_metadata": {"format": "published_regional_audio_video", "lyrics_status": "metadata_only_pending_transcription"},
+      "source": ["SRC-PANGI-IN"],
+      "license": "Performer / Publisher Copyright (Metadata Cataloged Only)",
+      "verification_status": "needs_review"
+    },
+    {
+      "song_id": "SONG-0005",
+      "original_title": "Devikothi Jatra Lagori",
+      "original_lyrics": "",
+      "script": "Devanagari / Oral",
+      "transcription": "",
+      "translation": "",
+      "song_category": "festival_song",
+      "tradition": "Jatra / Festival Folk",
+      "dialect": ["general"],
+      "performer_or_contributor": "Jeewan Thakur Pangwal",
+      "collection_location": "Pangi / Chamba region, Himachal Pradesh",
+      "recording_metadata": {"format": "published_regional_audio_video", "lyrics_status": "metadata_only_pending_transcription"},
+      "source": ["SRC-PANGI-IN"],
+      "license": "Performer / Publisher Copyright (Metadata Cataloged Only)",
+      "verification_status": "needs_review"
+    }
+  ]
+}

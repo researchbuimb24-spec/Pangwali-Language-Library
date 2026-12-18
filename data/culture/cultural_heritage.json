@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "collection": "Pangi Valley Cultural & Festival Documentation",
+    "language": "Pangwali (pgg)"
+  },
+  "entries": [
+    {
+      "id": "CULT-0001",
+      "name": "Jukaru (Jhukaru / Zukaroo)",
+      "category": "festivals_celebrations",
+      "season_or_timing": "Peak winter (typically February, spanning 10-12 days)",
+      "summary": "Grand winter festival of the Pangwal community symbolizing mutual brotherhood and community bonding while the Pangi Valley is snow-bound.",
+      "key_customs": [
+        "Silah: house cleaning and whitewashing at the start of the festival",
+        "Baliraja worship: creating sacred Chauka patterns and ritual goat/ram figures from wheat or barley flour (sattu)",
+        "Padid: visiting neighbors' and relatives' homes to exchange greetings and seek elders' blessings",
+        "Traditional foods such as Bhares Bhangri",
+        "Ghurai singing and Pangwali Natti circle dances"
+      ],
+      "source": ["SRC-KEEKLI-JUKARU"],
+      "verification_status": "verified"
+    },
+    {
+      "id": "CULT-0002",
+      "name": "Phool Yatra",
+      "category": "festivals_celebrations",
+      "season_or_timing": "Seasonal floral celebration",
+      "summary": "Traditional seasonal celebration connecting Himalayan communities in Pangi and neighboring valleys to nature, seasonal transition, and floral offerings to local deities.",
+      "key_customs": ["Floral offerings and community gatherings"],
+      "source": ["SRC-KEEKLI-JUKARU"],
+      "verification_status": "verified"
+    },
+    {
+      "id": "CULT-0003",
+      "name": "Mindhal Mata & Devikothi Jatra Traditions",
+      "category": "religion_traditions",
+      "season_or_timing": "Regional fairs and pilgrimage cycles",
+      "summary": "Devotional traditions centered on Mindhal Mata and regional fairs such as Devikothi Jatra, celebrated in local folk songs.",
+      "key_customs": ["Devotional singing and regional fair gatherings"],
+      "source": ["SRC-PANGI-IN"],
+      "verification_status": "verified"
+    }
+  ]
+}
