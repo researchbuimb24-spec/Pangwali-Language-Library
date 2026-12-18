@@ -25,7 +25,7 @@ def test_unified_pangwali_facade():
         cross = pgl.search.search_all("Jukaru")
         assert len(cross["culture"]) == 1
         stats = pgl.corpus.stats()
-        assert stats["dictionary"]["verified_entries"] == 48
+        assert stats["dictionary"]["verified_entries"] == 60
     finally:
         pgl.close()
 

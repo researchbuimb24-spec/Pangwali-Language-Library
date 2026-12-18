@@ -21,7 +21,10 @@
       "dialect": "general",
       "contributor": "PangwaliLang Research Compilation",
       "source": ["SRC-MANIHELU"],
-      "verification_status": "verified"
+      "verification_status": "verified",
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "translation_precision": "contextual_summary_needs_native_gloss"
     },
     {
       "id": "TRANS-0002",
@@ -35,7 +38,10 @@
       "dialect": "general",
       "contributor": "PangwaliLang Research Compilation",
       "source": ["SRC-MANIHELU"],
-      "verification_status": "verified"
+      "verification_status": "verified",
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "translation_precision": "contextual_summary_needs_native_gloss"
     },
     {
       "id": "TRANS-0003",
@@ -49,7 +55,10 @@
       "dialect": "general",
       "contributor": "PangwaliLang Research Compilation",
       "source": ["SRC-MANIHELU"],
-      "verification_status": "verified"
+      "verification_status": "verified",
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "translation_precision": "direct_lexical_gloss"
     },
     {
       "id": "TRANS-0004",
@@ -63,7 +72,10 @@
       "dialect": "general",
       "contributor": "PangwaliLang Research Compilation",
       "source": ["SRC-WIKI-PANGWALI"],
-      "verification_status": "verified"
+      "verification_status": "verified",
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "translation_precision": "direct_lexical_gloss"
     }
   ]
 }

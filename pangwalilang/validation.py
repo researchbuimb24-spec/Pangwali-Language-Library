@@ -286,6 +286,52 @@ def validate_translations(data_dir: Path | None = None) -> ValidationReport:
     return report
 
 
+def validate_community_data(data_dir: Path | None = None) -> ValidationReport:
+    """Validate community submissions, consent flags, field collections, and audio metadata."""
+    root = data_dir or default_data_dir()
+    report = ValidationReport()
+    sub_path = root / "community" / "submissions.json"
+    if sub_path.exists():
+        subs = load_json(sub_path).get("submissions", [])
+        seen: set[str] = set()
+        for sub in subs:
+            report.checked_records += 1
+            sid = sub.get("submission_id", "<unknown>")
+            if sid in seen:
+                report.errors.append(f"{sid}: duplicate submission_id")
+            seen.add(sid)
+            if sub.get("verification_status") not in VALID_STATUSES:
+                report.errors.append(f"{sid}: invalid verification_status '{sub.get('verification_status')}'")
+            if not sub.get("consent", {}).get("granted"):
+                report.errors.append(f"{sid}: missing explicit contributor consent")
+            if not sub.get("contributor", {}).get("name"):
+                report.errors.append(f"{sid}: missing contributor attribution")
+
+    audio_path = root / "community" / "audio_metadata.json"
+    if audio_path.exists():
+        for rec in load_json(audio_path).get("recordings", []):
+            report.checked_records += 1
+            rid = rec.get("recording_id", "<audio>")
+            if rec.get("is_synthetic"):
+                report.errors.append(f"{rid}: synthetic audio is prohibited")
+            if not rec.get("consent_granted"):
+                report.errors.append(f"{rid}: missing speaker consent")
+
+    for queue_rel, key, id_field in (
+        ("community/dictionary_verification_queue.json", "verifications", "verification_id"),
+        ("community/conversation_collection.json", "collected_expressions", "collection_id"),
+        ("community/heritage_submissions.json", "items", "heritage_id"),
+    ):
+        qpath = root / queue_rel
+        if qpath.exists():
+            for item in load_json(qpath).get(key, []):
+                report.checked_records += 1
+                iid = item.get(id_field, "<unknown>")
+                if not item.get("consent_granted"):
+                    report.errors.append(f"{iid}: missing explicit consent in {queue_rel}")
+    return report
+
+
 def validate_all(data_dir: Path | None = None) -> ValidationReport:
     """Run all available dataset validators and aggregate into one report."""
     combined = ValidationReport()
@@ -295,6 +341,7 @@ def validate_all(data_dir: Path | None = None) -> ValidationReport:
         validate_heritage_and_conversations(data_dir=data_dir),
         validate_grammar_and_dialects(data_dir=data_dir),
         validate_translations(data_dir=data_dir),
+        validate_community_data(data_dir=data_dir),
     ):
         combined.errors.extend(sub.errors)
         combined.warnings.extend(sub.warnings)

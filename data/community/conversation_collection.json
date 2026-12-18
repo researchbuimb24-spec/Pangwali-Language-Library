@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "collection": "Pangwali Pending Conversational Domains Field Collection Queue",
+    "priority_domains": [
+      "greetings",
+      "introductions",
+      "family_conversations",
+      "everyday_questions",
+      "food_and_hospitality",
+      "shopping",
+      "travel_and_directions",
+      "education",
+      "weather",
+      "occupations",
+      "festivals"
+    ]
+  },
+  "collected_expressions": []
+}

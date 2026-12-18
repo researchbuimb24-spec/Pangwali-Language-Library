@@ -16,15 +16,15 @@ def test_required_project_files_exist():
 def test_full_dataset_validation():
     report = validate_all(ROOT / "data")
     assert report.is_valid, f"Validation errors: {report.errors}"
-    assert report.checked_records == 84
+    assert report.checked_records == 96
 
 
 def test_corpus_stats_exact_counts():
     pgl = Pangwali(ROOT / "data")
     try:
         stats = pgl.corpus.stats()
-        assert stats["dictionary"]["verified_entries"] == 48
-        assert stats["dictionary"]["unique_headwords"] == 48
+        assert stats["dictionary"]["verified_entries"] == 60
+        assert stats["dictionary"]["unique_headwords"] == 60
         assert stats["dictionary"]["unverified_community_entries"] == 0
         assert stats["books"]["cataloged_books"] == 5
         assert stats["books"]["books_with_local_excerpts_or_text"] == 1
@@ -35,6 +35,6 @@ def test_corpus_stats_exact_counts():
         assert stats["grammar_and_dialects"]["grammar_rules"] == 7
         assert stats["grammar_and_dialects"]["documented_dialects"] == 4
         assert stats["translations"]["verified_phrase_and_lexical_records"] == 4
-        assert stats["sources"]["registered_sources"] == 10
+        assert stats["sources"]["registered_sources"] == 13
     finally:
         pgl.close()

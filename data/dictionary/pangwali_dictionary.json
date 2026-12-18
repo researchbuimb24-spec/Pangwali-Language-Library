@@ -16,24 +16,43 @@
       "ipa": null,
       "part_of_speech": "proper_noun",
       "meanings": {
-        "english": ["Pangwali", "the Western Pahari language of Pangi Valley"],
-        "hindi": ["पंगवाड़ी"],
+        "english": [
+          "Pangwali",
+          "the Western Pahari language of Pangi Valley"
+        ],
+        "hindi": [
+          "पंगवाड़ी"
+        ],
         "urdu": []
       },
       "definition": "Autonym for the Indo-Aryan Western Pahari language spoken primarily in the Pangi Valley of Chamba district, Himachal Pradesh.",
       "examples": [],
-      "dialect": ["general"],
+      "dialect": [
+        "general"
+      ],
       "semantic_category": "folk_culture",
-      "variants": ["Pangwali"],
+      "variants": [
+        "Pangwali"
+      ],
       "etymology": null,
-      "source": ["SRC-WIKI-PANGWALI"],
+      "source": [
+        "SRC-WIKI-PANGWALI"
+      ],
       "contributor": "PangwaliLang Research Compilation",
       "verification_status": "verified",
       "license": "CC BY-SA 4.0",
       "collection_date": "2026-12-18",
       "verification_history": [
-        {"date": "2026-12-18", "actor": "research_audit", "status": "verified", "note": "Attested in Wikipedia Pangwali language article in both Devanagari and Takri."}
-      ]
+        {
+          "date": "2026-12-18",
+          "actor": "research_audit",
+          "status": "verified",
+          "note": "Attested in Wikipedia Pangwali language article in both Devanagari and Takri."
+        }
+      ],
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": []
     },
     {
       "id": "PANG-000002",
@@ -45,24 +64,39 @@
       "ipa": null,
       "part_of_speech": "numeral",
       "meanings": {
-        "english": ["one"],
+        "english": [
+          "one"
+        ],
         "hindi": [],
         "urdu": []
       },
       "definition": "Cardinal numeral 1.",
       "examples": [],
-      "dialect": ["general"],
+      "dialect": [
+        "general"
+      ],
       "semantic_category": "numbers_mathematics",
       "variants": [],
       "etymology": null,
-      "source": ["SRC-WIKT-SWADESH", "SRC-WIKI-PANGWALI"],
+      "source": [
+        "SRC-WIKT-SWADESH",
+        "SRC-WIKI-PANGWALI"
+      ],
       "contributor": "PangwaliLang Research Compilation",
       "verification_status": "verified",
       "license": "CC BY-SA 4.0",
       "collection_date": "2026-12-18",
       "verification_history": [
-        {"date": "2026-12-18", "actor": "research_audit", "status": "verified", "note": "Attested in Wiktionary Pangwali Swadesh list and Wikipedia."}
-      ]
+        {
+          "date": "2026-12-18",
+          "actor": "research_audit",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pangwali Swadesh list and Wikipedia."
+        }
+      ],
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": []
     },
     {
       "id": "PANG-000003",
@@ -74,24 +108,38 @@
       "ipa": null,
       "part_of_speech": "numeral",
       "meanings": {
-        "english": ["two"],
+        "english": [
+          "two"
+        ],
         "hindi": [],
         "urdu": []
       },
       "definition": "Cardinal numeral 2.",
       "examples": [],
-      "dialect": ["general"],
+      "dialect": [
+        "general"
+      ],
       "semantic_category": "numbers_mathematics",
       "variants": [],
       "etymology": null,
-      "source": ["SRC-WIKT-SWADESH"],
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
       "contributor": "PangwaliLang Research Compilation",
       "verification_status": "verified",
       "license": "CC BY-SA 4.0",
       "collection_date": "2026-12-18",
       "verification_history": [
-        {"date": "2026-12-18", "actor": "research_audit", "status": "verified", "note": "Attested in Wiktionary Pangwali Swadesh list."}
-      ]
+        {
+          "date": "2026-12-18",
+          "actor": "research_audit",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pangwali Swadesh list."
+        }
+      ],
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": []
     },
     {
       "id": "PANG-000004",
@@ -103,24 +151,38 @@
       "ipa": null,
       "part_of_speech": "numeral",
       "meanings": {
-        "english": ["three"],
+        "english": [
+          "three"
+        ],
         "hindi": [],
         "urdu": []
       },
       "definition": "Cardinal numeral 3.",
       "examples": [],
-      "dialect": ["general"],
+      "dialect": [
+        "general"
+      ],
       "semantic_category": "numbers_mathematics",
       "variants": [],
       "etymology": null,
-      "source": ["SRC-WIKT-SWADESH"],
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
       "contributor": "PangwaliLang Research Compilation",
       "verification_status": "verified",
       "license": "CC BY-SA 4.0",
       "collection_date": "2026-12-18",
       "verification_history": [
-        {"date": "2026-12-18", "actor": "research_audit", "status": "verified", "note": "Attested in Wiktionary Pangwali Swadesh list."}
-      ]
+        {
+          "date": "2026-12-18",
+          "actor": "research_audit",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pangwali Swadesh list."
+        }
+      ],
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": []
     },
     {
       "id": "PANG-000005",
@@ -132,24 +194,38 @@
       "ipa": null,
       "part_of_speech": "numeral",
       "meanings": {
-        "english": ["four"],
+        "english": [
+          "four"
+        ],
         "hindi": [],
         "urdu": []
       },
       "definition": "Cardinal numeral 4.",
       "examples": [],
-      "dialect": ["general"],
+      "dialect": [
+        "general"
+      ],
       "semantic_category": "numbers_mathematics",
       "variants": [],
       "etymology": null,
-      "source": ["SRC-WIKT-SWADESH"],
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
       "contributor": "PangwaliLang Research Compilation",
       "verification_status": "verified",
       "license": "CC BY-SA 4.0",
       "collection_date": "2026-12-18",
       "verification_history": [
-        {"date": "2026-12-18", "actor": "research_audit", "status": "verified", "note": "Attested in Wiktionary Pangwali Swadesh list."}
-      ]
+        {
+          "date": "2026-12-18",
+          "actor": "research_audit",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pangwali Swadesh list."
+        }
+      ],
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": []
     },
     {
       "id": "PANG-000006",
@@ -161,24 +237,42 @@
       "ipa": null,
       "part_of_speech": "noun",
       "meanings": {
-        "english": ["water"],
+        "english": [
+          "water"
+        ],
         "hindi": [],
         "urdu": []
       },
       "definition": "Water.",
       "examples": [],
-      "dialect": ["general"],
+      "dialect": [
+        "general"
+      ],
       "semantic_category": "nature_environment",
-      "variants": ["पाणि", "pāṇi", "pāṇī"],
+      "variants": [
+        "पाणि",
+        "pāṇi",
+        "pāṇī"
+      ],
       "etymology": null,
-      "source": ["SRC-WIKT-SWADESH"],
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
       "contributor": "PangwaliLang Research Compilation",
       "verification_status": "verified",
       "license": "CC BY-SA 4.0",
       "collection_date": "2026-12-18",
       "verification_history": [
-        {"date": "2026-12-18", "actor": "research_audit", "status": "verified", "note": "Attested in Wiktionary Pangwali Swadesh list."}
-      ]
+        {
+          "date": "2026-12-18",
+          "actor": "research_audit",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pangwali Swadesh list."
+        }
+      ],
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": []
     },
     {
       "id": "PANG-000007",
@@ -190,24 +284,41 @@
       "ipa": null,
       "part_of_speech": "noun",
       "meanings": {
-        "english": ["fire"],
+        "english": [
+          "fire"
+        ],
         "hindi": [],
         "urdu": []
       },
       "definition": "Fire.",
       "examples": [],
-      "dialect": ["general"],
+      "dialect": [
+        "general"
+      ],
       "semantic_category": "nature_environment",
-      "variants": ["आगो", "āgo"],
+      "variants": [
+        "आगो",
+        "āgo"
+      ],
       "etymology": null,
-      "source": ["SRC-WIKT-SWADESH"],
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
       "contributor": "PangwaliLang Research Compilation",
       "verification_status": "verified",
       "license": "CC BY-SA 4.0",
       "collection_date": "2026-12-18",
       "verification_history": [
-        {"date": "2026-12-18", "actor": "research_audit", "status": "verified", "note": "Attested in Wiktionary Pangwali Swadesh list."}
-      ]
+        {
+          "date": "2026-12-18",
+          "actor": "research_audit",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pangwali Swadesh list."
+        }
+      ],
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": []
     },
     {
       "id": "PANG-000008",
@@ -219,24 +330,41 @@
       "ipa": null,
       "part_of_speech": "noun",
       "meanings": {
-        "english": ["snow", "ice"],
+        "english": [
+          "snow",
+          "ice"
+        ],
         "hindi": [],
         "urdu": []
       },
       "definition": "Snow or ice.",
       "examples": [],
-      "dialect": ["general"],
+      "dialect": [
+        "general"
+      ],
       "semantic_category": "weather_seasons",
-      "variants": ["dang"],
+      "variants": [
+        "dang"
+      ],
       "etymology": null,
-      "source": ["SRC-WIKT-SWADESH"],
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
       "contributor": "PangwaliLang Research Compilation",
       "verification_status": "verified",
       "license": "CC BY-SA 4.0",
       "collection_date": "2026-12-18",
       "verification_history": [
-        {"date": "2026-12-18", "actor": "research_audit", "status": "verified", "note": "Attested in Wiktionary Pangwali Swadesh list item 164."}
-      ]
+        {
+          "date": "2026-12-18",
+          "actor": "research_audit",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pangwali Swadesh list item 164."
+        }
+      ],
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": []
     },
     {
       "id": "PANG-000009",
@@ -248,24 +376,38 @@
       "ipa": null,
       "part_of_speech": "noun",
       "meanings": {
-        "english": ["wind"],
+        "english": [
+          "wind"
+        ],
         "hindi": [],
         "urdu": []
       },
       "definition": "Wind, breeze.",
       "examples": [],
-      "dialect": ["general"],
+      "dialect": [
+        "general"
+      ],
       "semantic_category": "weather_seasons",
       "variants": [],
       "etymology": null,
-      "source": ["SRC-WIKT-SWADESH"],
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
       "contributor": "PangwaliLang Research Compilation",
       "verification_status": "verified",
       "license": "CC BY-SA 4.0",
       "collection_date": "2026-12-18",
       "verification_history": [
-        {"date": "2026-12-18", "actor": "research_audit", "status": "verified", "note": "Attested in Wiktionary Pangwali Swadesh list item 163."}
-      ]
+        {
+          "date": "2026-12-18",
+          "actor": "research_audit",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pangwali Swadesh list item 163."
+        }
+      ],
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": []
     },
     {
       "id": "PANG-000010",
@@ -277,24 +419,38 @@
       "ipa": null,
       "part_of_speech": "noun",
       "meanings": {
-        "english": ["stone"],
+        "english": [
+          "stone"
+        ],
         "hindi": [],
         "urdu": []
       },
       "definition": "Stone, rock.",
       "examples": [],
-      "dialect": ["general"],
+      "dialect": [
+        "general"
+      ],
       "semantic_category": "nature_environment",
       "variants": [],
       "etymology": null,
-      "source": ["SRC-WIKT-SWADESH"],
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
       "contributor": "PangwaliLang Research Compilation",
       "verification_status": "verified",
       "license": "CC BY-SA 4.0",
       "collection_date": "2026-12-18",
       "verification_history": [
-        {"date": "2026-12-18", "actor": "research_audit", "status": "verified", "note": "Attested in Wiktionary Pangwali Swadesh list."}
-      ]
+        {
+          "date": "2026-12-18",
+          "actor": "research_audit",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pangwali Swadesh list."
+        }
+      ],
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": []
     },
     {
       "id": "PANG-000011",
@@ -306,24 +462,41 @@
       "ipa": null,
       "part_of_speech": "noun",
       "meanings": {
-        "english": ["tree"],
+        "english": [
+          "tree"
+        ],
         "hindi": [],
         "urdu": []
       },
       "definition": "Tree.",
       "examples": [],
-      "dialect": ["general"],
+      "dialect": [
+        "general"
+      ],
       "semantic_category": "plants_trees",
-      "variants": ["बुटा", "buṭā"],
+      "variants": [
+        "बुटा",
+        "buṭā"
+      ],
       "etymology": null,
-      "source": ["SRC-WIKT-SWADESH"],
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
       "contributor": "PangwaliLang Research Compilation",
       "verification_status": "verified",
       "license": "CC BY-SA 4.0",
       "collection_date": "2026-12-18",
       "verification_history": [
-        {"date": "2026-12-18", "actor": "research_audit", "status": "verified", "note": "Attested in Wiktionary Pangwali Swadesh list."}
-      ]
+        {
+          "date": "2026-12-18",
+          "actor": "research_audit",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pangwali Swadesh list."
+        }
+      ],
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": []
     },
     {
       "id": "PANG-000012",
@@ -335,24 +508,38 @@
       "ipa": null,
       "part_of_speech": "noun",
       "meanings": {
-        "english": ["dog"],
+        "english": [
+          "dog"
+        ],
         "hindi": [],
         "urdu": []
       },
       "definition": "Dog.",
       "examples": [],
-      "dialect": ["general"],
+      "dialect": [
+        "general"
+      ],
       "semantic_category": "animals",
       "variants": [],
       "etymology": null,
-      "source": ["SRC-WIKT-SWADESH"],
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
       "contributor": "PangwaliLang Research Compilation",
       "verification_status": "verified",
       "license": "CC BY-SA 4.0",
       "collection_date": "2026-12-18",
       "verification_history": [
-        {"date": "2026-12-18", "actor": "research_audit", "status": "verified", "note": "Attested in Wiktionary Pangwali Swadesh list."}
-      ]
+        {
+          "date": "2026-12-18",
+          "actor": "research_audit",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pangwali Swadesh list."
+        }
+      ],
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": []
     },
     {
       "id": "PANG-000013",
@@ -364,24 +551,38 @@
       "ipa": null,
       "part_of_speech": "noun",
       "meanings": {
-        "english": ["head"],
+        "english": [
+          "head"
+        ],
         "hindi": [],
         "urdu": []
       },
       "definition": "Head (anatomical).",
       "examples": [],
-      "dialect": ["general"],
+      "dialect": [
+        "general"
+      ],
       "semantic_category": "human_body",
       "variants": [],
       "etymology": null,
-      "source": ["SRC-WIKT-SWADESH"],
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
       "contributor": "PangwaliLang Research Compilation",
       "verification_status": "verified",
       "license": "CC BY-SA 4.0",
       "collection_date": "2026-12-18",
       "verification_history": [
-        {"date": "2026-12-18", "actor": "research_audit", "status": "verified", "note": "Attested in Wiktionary Pahari Swadesh lists."}
-      ]
+        {
+          "date": "2026-12-18",
+          "actor": "research_audit",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pahari Swadesh lists."
+        }
+      ],
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": []
     },
     {
       "id": "PANG-000014",
@@ -393,24 +594,39 @@
       "ipa": null,
       "part_of_speech": "noun",
       "meanings": {
-        "english": ["eye", "eyes"],
+        "english": [
+          "eye",
+          "eyes"
+        ],
         "hindi": [],
         "urdu": []
       },
       "definition": "Eye / eyes.",
       "examples": [],
-      "dialect": ["general"],
+      "dialect": [
+        "general"
+      ],
       "semantic_category": "human_body",
       "variants": [],
       "etymology": null,
-      "source": ["SRC-WIKT-SWADESH"],
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
       "contributor": "PangwaliLang Research Compilation",
       "verification_status": "verified",
       "license": "CC BY-SA 4.0",
       "collection_date": "2026-12-18",
       "verification_history": [
-        {"date": "2026-12-18", "actor": "research_audit", "status": "verified", "note": "Attested in Wiktionary Pahari Swadesh lists."}
-      ]
+        {
+          "date": "2026-12-18",
+          "actor": "research_audit",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pahari Swadesh lists."
+        }
+      ],
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": []
     },
     {
       "id": "PANG-000015",
@@ -422,24 +638,38 @@
       "ipa": null,
       "part_of_speech": "noun",
       "meanings": {
-        "english": ["ear"],
+        "english": [
+          "ear"
+        ],
         "hindi": [],
         "urdu": []
       },
       "definition": "Ear.",
       "examples": [],
-      "dialect": ["general"],
+      "dialect": [
+        "general"
+      ],
       "semantic_category": "human_body",
       "variants": [],
       "etymology": null,
-      "source": ["SRC-WIKT-SWADESH"],
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
       "contributor": "PangwaliLang Research Compilation",
       "verification_status": "verified",
       "license": "CC BY-SA 4.0",
       "collection_date": "2026-12-18",
       "verification_history": [
-        {"date": "2026-12-18", "actor": "research_audit", "status": "verified", "note": "Attested in Wiktionary Pahari Swadesh lists."}
-      ]
+        {
+          "date": "2026-12-18",
+          "actor": "research_audit",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pahari Swadesh lists."
+        }
+      ],
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": []
     },
     {
       "id": "PANG-000016",
@@ -451,24 +681,38 @@
       "ipa": null,
       "part_of_speech": "noun",
       "meanings": {
-        "english": ["nose"],
+        "english": [
+          "nose"
+        ],
         "hindi": [],
         "urdu": []
       },
       "definition": "Nose.",
       "examples": [],
-      "dialect": ["general"],
+      "dialect": [
+        "general"
+      ],
       "semantic_category": "human_body",
       "variants": [],
       "etymology": null,
-      "source": ["SRC-WIKT-SWADESH"],
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
       "contributor": "PangwaliLang Research Compilation",
       "verification_status": "verified",
       "license": "CC BY-SA 4.0",
       "collection_date": "2026-12-18",
       "verification_history": [
-        {"date": "2026-12-18", "actor": "research_audit", "status": "verified", "note": "Attested in Wiktionary Pahari Swadesh lists."}
-      ]
+        {
+          "date": "2026-12-18",
+          "actor": "research_audit",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pahari Swadesh lists."
+        }
+      ],
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": []
     },
     {
       "id": "PANG-000017",
@@ -480,24 +724,38 @@
       "ipa": null,
       "part_of_speech": "noun",
       "meanings": {
-        "english": ["mouth"],
+        "english": [
+          "mouth"
+        ],
         "hindi": [],
         "urdu": []
       },
       "definition": "Mouth.",
       "examples": [],
-      "dialect": ["general"],
+      "dialect": [
+        "general"
+      ],
       "semantic_category": "human_body",
       "variants": [],
       "etymology": null,
-      "source": ["SRC-WIKT-SWADESH"],
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
       "contributor": "PangwaliLang Research Compilation",
       "verification_status": "verified",
       "license": "CC BY-SA 4.0",
       "collection_date": "2026-12-18",
       "verification_history": [
-        {"date": "2026-12-18", "actor": "research_audit", "status": "verified", "note": "Attested in Wiktionary Pahari Swadesh lists."}
-      ]
+        {
+          "date": "2026-12-18",
+          "actor": "research_audit",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pahari Swadesh lists."
+        }
+      ],
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": []
     },
     {
       "id": "PANG-000018",
@@ -509,24 +767,38 @@
       "ipa": null,
       "part_of_speech": "noun",
       "meanings": {
-        "english": ["hand"],
+        "english": [
+          "hand"
+        ],
         "hindi": [],
         "urdu": []
       },
       "definition": "Hand.",
       "examples": [],
-      "dialect": ["general"],
+      "dialect": [
+        "general"
+      ],
       "semantic_category": "human_body",
       "variants": [],
       "etymology": null,
-      "source": ["SRC-WIKT-SWADESH"],
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
       "contributor": "PangwaliLang Research Compilation",
       "verification_status": "verified",
       "license": "CC BY-SA 4.0",
       "collection_date": "2026-12-18",
       "verification_history": [
-        {"date": "2026-12-18", "actor": "research_audit", "status": "verified", "note": "Attested in Wiktionary Pahari Swadesh lists."}
-      ]
+        {
+          "date": "2026-12-18",
+          "actor": "research_audit",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pahari Swadesh lists."
+        }
+      ],
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": []
     },
     {
       "id": "PANG-000019",
@@ -538,24 +810,38 @@
       "ipa": null,
       "part_of_speech": "noun",
       "meanings": {
-        "english": ["heart"],
+        "english": [
+          "heart"
+        ],
         "hindi": [],
         "urdu": []
       },
       "definition": "Heart.",
       "examples": [],
-      "dialect": ["general"],
+      "dialect": [
+        "general"
+      ],
       "semantic_category": "human_body",
       "variants": [],
       "etymology": null,
-      "source": ["SRC-WIKT-SWADESH"],
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
       "contributor": "PangwaliLang Research Compilation",
       "verification_status": "verified",
       "license": "CC BY-SA 4.0",
       "collection_date": "2026-12-18",
       "verification_history": [
-        {"date": "2026-12-18", "actor": "research_audit", "status": "verified", "note": "Attested in Wiktionary Pahari Swadesh lists (romanized source form preserved)."}
-      ]
+        {
+          "date": "2026-12-18",
+          "actor": "research_audit",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pahari Swadesh lists (romanized source form preserved)."
+        }
+      ],
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": []
     },
     {
       "id": "PANG-000020",
@@ -567,24 +853,38 @@
       "ipa": null,
       "part_of_speech": "noun",
       "meanings": {
-        "english": ["blood"],
+        "english": [
+          "blood"
+        ],
         "hindi": [],
         "urdu": []
       },
       "definition": "Blood.",
       "examples": [],
-      "dialect": ["general"],
+      "dialect": [
+        "general"
+      ],
       "semantic_category": "human_body",
       "variants": [],
       "etymology": null,
-      "source": ["SRC-WIKT-SWADESH"],
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
       "contributor": "PangwaliLang Research Compilation",
       "verification_status": "verified",
       "license": "CC BY-SA 4.0",
       "collection_date": "2026-12-18",
       "verification_history": [
-        {"date": "2026-12-18", "actor": "research_audit", "status": "verified", "note": "Attested in Wiktionary Pahari Swadesh lists (romanized source form preserved)."}
-      ]
+        {
+          "date": "2026-12-18",
+          "actor": "research_audit",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pahari Swadesh lists (romanized source form preserved)."
+        }
+      ],
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": []
     },
     {
       "id": "PANG-000021",
@@ -596,24 +896,38 @@
       "ipa": null,
       "part_of_speech": "noun",
       "meanings": {
-        "english": ["mother"],
+        "english": [
+          "mother"
+        ],
         "hindi": [],
         "urdu": []
       },
       "definition": "Mother.",
       "examples": [],
-      "dialect": ["general"],
+      "dialect": [
+        "general"
+      ],
       "semantic_category": "family_relationships",
       "variants": [],
       "etymology": null,
-      "source": ["SRC-WIKT-SWADESH"],
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
       "contributor": "PangwaliLang Research Compilation",
       "verification_status": "verified",
       "license": "CC BY-SA 4.0",
       "collection_date": "2026-12-18",
       "verification_history": [
-        {"date": "2026-12-18", "actor": "research_audit", "status": "verified", "note": "Attested in Wiktionary Pangwali Swadesh list."}
-      ]
+        {
+          "date": "2026-12-18",
+          "actor": "research_audit",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pangwali Swadesh list."
+        }
+      ],
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": []
     },
     {
       "id": "PANG-000022",
@@ -625,24 +939,41 @@
       "ipa": null,
       "part_of_speech": "noun",
       "meanings": {
-        "english": ["father"],
+        "english": [
+          "father"
+        ],
         "hindi": [],
         "urdu": []
       },
       "definition": "Father.",
       "examples": [],
-      "dialect": ["general"],
+      "dialect": [
+        "general"
+      ],
       "semantic_category": "family_relationships",
-      "variants": ["bau", "bāū"],
+      "variants": [
+        "bau",
+        "bāū"
+      ],
       "etymology": null,
-      "source": ["SRC-WIKT-SWADESH"],
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
       "contributor": "PangwaliLang Research Compilation",
       "verification_status": "verified",
       "license": "CC BY-SA 4.0",
       "collection_date": "2026-12-18",
       "verification_history": [
-        {"date": "2026-12-18", "actor": "research_audit", "status": "verified", "note": "Attested in Wiktionary Pangwali Swadesh list."}
-      ]
+        {
+          "date": "2026-12-18",
+          "actor": "research_audit",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pangwali Swadesh list."
+        }
+      ],
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": []
     },
     {
       "id": "PANG-000023",
@@ -654,24 +985,41 @@
       "ipa": null,
       "part_of_speech": "noun",
       "meanings": {
-        "english": ["child"],
+        "english": [
+          "child"
+        ],
         "hindi": [],
         "urdu": []
       },
       "definition": "Child.",
       "examples": [],
-      "dialect": ["general"],
+      "dialect": [
+        "general"
+      ],
       "semantic_category": "family_relationships",
-      "variants": ["गभुर", "gabhur"],
+      "variants": [
+        "गभुर",
+        "gabhur"
+      ],
       "etymology": null,
-      "source": ["SRC-WIKT-SWADESH"],
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
       "contributor": "PangwaliLang Research Compilation",
       "verification_status": "verified",
       "license": "CC BY-SA 4.0",
       "collection_date": "2026-12-18",
       "verification_history": [
-        {"date": "2026-12-18", "actor": "research_audit", "status": "verified", "note": "Attested in Wiktionary Pangwali Swadesh list."}
-      ]
+        {
+          "date": "2026-12-18",
+          "actor": "research_audit",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pangwali Swadesh list."
+        }
+      ],
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": []
     },
     {
       "id": "PANG-000024",
@@ -683,24 +1031,38 @@
       "ipa": null,
       "part_of_speech": "noun",
       "meanings": {
-        "english": ["woman"],
+        "english": [
+          "woman"
+        ],
         "hindi": [],
         "urdu": []
       },
       "definition": "Woman.",
       "examples": [],
-      "dialect": ["general"],
+      "dialect": [
+        "general"
+      ],
       "semantic_category": "family_relationships",
       "variants": [],
       "etymology": null,
-      "source": ["SRC-WIKT-SWADESH"],
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
       "contributor": "PangwaliLang Research Compilation",
       "verification_status": "verified",
       "license": "CC BY-SA 4.0",
       "collection_date": "2026-12-18",
       "verification_history": [
-        {"date": "2026-12-18", "actor": "research_audit", "status": "verified", "note": "Attested in Wiktionary Pahari Swadesh lists."}
-      ]
+        {
+          "date": "2026-12-18",
+          "actor": "research_audit",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pahari Swadesh lists."
+        }
+      ],
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": []
     },
     {
       "id": "PANG-000025",
@@ -712,24 +1074,43 @@
       "ipa": null,
       "part_of_speech": "noun",
       "meanings": {
-        "english": ["person", "human", "man"],
+        "english": [
+          "person",
+          "human",
+          "man"
+        ],
         "hindi": [],
         "urdu": []
       },
       "definition": "Human being, person.",
       "examples": [],
-      "dialect": ["general"],
+      "dialect": [
+        "general"
+      ],
       "semantic_category": "family_relationships",
-      "variants": ["maṇũ", "māhṇū"],
+      "variants": [
+        "maṇũ",
+        "māhṇū"
+      ],
       "etymology": null,
-      "source": ["SRC-LSI-1916"],
+      "source": [
+        "SRC-LSI-1916"
+      ],
       "contributor": "PangwaliLang Research Compilation",
       "verification_status": "verified",
       "license": "Public Domain",
       "collection_date": "2026-12-18",
       "verification_history": [
-        {"date": "2026-12-18", "actor": "research_audit", "status": "verified", "note": "Attested in Grierson LSI / Western Pahari Pangi documentation."}
-      ]
+        {
+          "date": "2026-12-18",
+          "actor": "research_audit",
+          "status": "verified",
+          "note": "Attested in Grierson LSI / Western Pahari Pangi documentation."
+        }
+      ],
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": []
     },
     {
       "id": "PANG-000026",
@@ -741,24 +1122,39 @@
       "ipa": null,
       "part_of_speech": "verb",
       "meanings": {
-        "english": ["to eat", "eat"],
+        "english": [
+          "to eat",
+          "eat"
+        ],
         "hindi": [],
         "urdu": []
       },
       "definition": "To eat (verbal root/stem).",
       "examples": [],
-      "dialect": ["general"],
+      "dialect": [
+        "general"
+      ],
       "semantic_category": "food_cooking",
       "variants": [],
       "etymology": null,
-      "source": ["SRC-WIKT-SWADESH"],
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
       "contributor": "PangwaliLang Research Compilation",
       "verification_status": "verified",
       "license": "CC BY-SA 4.0",
       "collection_date": "2026-12-18",
       "verification_history": [
-        {"date": "2026-12-18", "actor": "research_audit", "status": "verified", "note": "Attested in Wiktionary Pangwali Swadesh list."}
-      ]
+        {
+          "date": "2026-12-18",
+          "actor": "research_audit",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pangwali Swadesh list."
+        }
+      ],
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": []
     },
     {
       "id": "PANG-000027",
@@ -770,24 +1166,39 @@
       "ipa": null,
       "part_of_speech": "verb",
       "meanings": {
-        "english": ["to drink", "drink"],
+        "english": [
+          "to drink",
+          "drink"
+        ],
         "hindi": [],
         "urdu": []
       },
       "definition": "To drink (verbal root/stem).",
       "examples": [],
-      "dialect": ["general"],
+      "dialect": [
+        "general"
+      ],
       "semantic_category": "food_cooking",
       "variants": [],
       "etymology": null,
-      "source": ["SRC-WIKT-SWADESH"],
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
       "contributor": "PangwaliLang Research Compilation",
       "verification_status": "verified",
       "license": "CC BY-SA 4.0",
       "collection_date": "2026-12-18",
       "verification_history": [
-        {"date": "2026-12-18", "actor": "research_audit", "status": "verified", "note": "Attested in Wiktionary Pangwali Swadesh list."}
-      ]
+        {
+          "date": "2026-12-18",
+          "actor": "research_audit",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pangwali Swadesh list."
+        }
+      ],
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": []
     },
     {
       "id": "PANG-000028",
@@ -799,24 +1210,39 @@
       "ipa": null,
       "part_of_speech": "verb",
       "meanings": {
-        "english": ["to sleep", "sleep"],
+        "english": [
+          "to sleep",
+          "sleep"
+        ],
         "hindi": [],
         "urdu": []
       },
       "definition": "To sleep (verbal root/stem).",
       "examples": [],
-      "dialect": ["general"],
+      "dialect": [
+        "general"
+      ],
       "semantic_category": "health_wellbeing",
       "variants": [],
       "etymology": null,
-      "source": ["SRC-WIKT-SWADESH"],
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
       "contributor": "PangwaliLang Research Compilation",
       "verification_status": "verified",
       "license": "CC BY-SA 4.0",
       "collection_date": "2026-12-18",
       "verification_history": [
-        {"date": "2026-12-18", "actor": "research_audit", "status": "verified", "note": "Attested in Wiktionary Pangwali Swadesh list."}
-      ]
+        {
+          "date": "2026-12-18",
+          "actor": "research_audit",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pangwali Swadesh list."
+        }
+      ],
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": []
     },
     {
       "id": "PANG-000029",
@@ -828,24 +1254,39 @@
       "ipa": null,
       "part_of_speech": "verb",
       "meanings": {
-        "english": ["to die", "die"],
+        "english": [
+          "to die",
+          "die"
+        ],
         "hindi": [],
         "urdu": []
       },
       "definition": "To die (verbal root/stem).",
       "examples": [],
-      "dialect": ["general"],
+      "dialect": [
+        "general"
+      ],
       "semantic_category": "health_wellbeing",
       "variants": [],
       "etymology": null,
-      "source": ["SRC-WIKT-SWADESH"],
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
       "contributor": "PangwaliLang Research Compilation",
       "verification_status": "verified",
       "license": "CC BY-SA 4.0",
       "collection_date": "2026-12-18",
       "verification_history": [
-        {"date": "2026-12-18", "actor": "research_audit", "status": "verified", "note": "Attested in Wiktionary Pangwali Swadesh list."}
-      ]
+        {
+          "date": "2026-12-18",
+          "actor": "research_audit",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pangwali Swadesh list."
+        }
+      ],
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": []
     },
     {
       "id": "PANG-000030",
@@ -857,24 +1298,44 @@
       "ipa": null,
       "part_of_speech": "verb",
       "meanings": {
-        "english": ["to come", "come"],
+        "english": [
+          "to come",
+          "come"
+        ],
         "hindi": [],
         "urdu": []
       },
       "definition": "To come (verbal root/stem).",
       "examples": [],
-      "dialect": ["general"],
+      "dialect": [
+        "general"
+      ],
       "semantic_category": "travel_transportation",
-      "variants": ["अइ", "आ", "ai", "ā"],
+      "variants": [
+        "अइ",
+        "आ",
+        "ai",
+        "ā"
+      ],
       "etymology": null,
-      "source": ["SRC-WIKT-SWADESH"],
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
       "contributor": "PangwaliLang Research Compilation",
       "verification_status": "verified",
       "license": "CC BY-SA 4.0",
       "collection_date": "2026-12-18",
       "verification_history": [
-        {"date": "2026-12-18", "actor": "research_audit", "status": "verified", "note": "Attested in Wiktionary Pangwali Swadesh list."}
-      ]
+        {
+          "date": "2026-12-18",
+          "actor": "research_audit",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pangwali Swadesh list."
+        }
+      ],
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": []
     },
     {
       "id": "PANG-000031",
@@ -886,24 +1347,42 @@
       "ipa": null,
       "part_of_speech": "adjective",
       "meanings": {
-        "english": ["big", "large"],
+        "english": [
+          "big",
+          "large"
+        ],
         "hindi": [],
         "urdu": []
       },
       "definition": "Big, large.",
       "examples": [],
-      "dialect": ["general"],
+      "dialect": [
+        "general"
+      ],
       "semantic_category": "colors_shapes",
-      "variants": ["बडा", "baḍā"],
+      "variants": [
+        "बडा",
+        "baḍā"
+      ],
       "etymology": null,
-      "source": ["SRC-WIKT-SWADESH"],
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
       "contributor": "PangwaliLang Research Compilation",
       "verification_status": "verified",
       "license": "CC BY-SA 4.0",
       "collection_date": "2026-12-18",
       "verification_history": [
-        {"date": "2026-12-18", "actor": "research_audit", "status": "verified", "note": "Attested in Wiktionary Pangwali Swadesh list."}
-      ]
+        {
+          "date": "2026-12-18",
+          "actor": "research_audit",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pangwali Swadesh list."
+        }
+      ],
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": []
     },
     {
       "id": "PANG-000032",
@@ -915,24 +1394,38 @@
       "ipa": null,
       "part_of_speech": "adjective",
       "meanings": {
-        "english": ["long"],
+        "english": [
+          "long"
+        ],
         "hindi": [],
         "urdu": []
       },
       "definition": "Long.",
       "examples": [],
-      "dialect": ["general"],
+      "dialect": [
+        "general"
+      ],
       "semantic_category": "colors_shapes",
       "variants": [],
       "etymology": null,
-      "source": ["SRC-WIKT-SWADESH"],
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
       "contributor": "PangwaliLang Research Compilation",
       "verification_status": "verified",
       "license": "CC BY-SA 4.0",
       "collection_date": "2026-12-18",
       "verification_history": [
-        {"date": "2026-12-18", "actor": "research_audit", "status": "verified", "note": "Attested in Wiktionary Pangwali Swadesh list."}
-      ]
+        {
+          "date": "2026-12-18",
+          "actor": "research_audit",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pangwali Swadesh list."
+        }
+      ],
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": []
     },
     {
       "id": "PANG-000033",
@@ -944,24 +1437,38 @@
       "ipa": null,
       "part_of_speech": "adjective",
       "meanings": {
-        "english": ["small"],
+        "english": [
+          "small"
+        ],
         "hindi": [],
         "urdu": []
       },
       "definition": "Small, little.",
       "examples": [],
-      "dialect": ["general"],
+      "dialect": [
+        "general"
+      ],
       "semantic_category": "colors_shapes",
       "variants": [],
       "etymology": null,
-      "source": ["SRC-WIKT-SWADESH"],
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
       "contributor": "PangwaliLang Research Compilation",
       "verification_status": "verified",
       "license": "CC BY-SA 4.0",
       "collection_date": "2026-12-18",
       "verification_history": [
-        {"date": "2026-12-18", "actor": "research_audit", "status": "verified", "note": "Attested in Wiktionary Pangwali Swadesh list."}
-      ]
+        {
+          "date": "2026-12-18",
+          "actor": "research_audit",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pangwali Swadesh list."
+        }
+      ],
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": []
     },
     {
       "id": "PANG-000034",
@@ -973,24 +1480,38 @@
       "ipa": null,
       "part_of_speech": "adjective",
       "meanings": {
-        "english": ["cold"],
+        "english": [
+          "cold"
+        ],
         "hindi": [],
         "urdu": []
       },
       "definition": "Cold.",
       "examples": [],
-      "dialect": ["general"],
+      "dialect": [
+        "general"
+      ],
       "semantic_category": "weather_seasons",
       "variants": [],
       "etymology": null,
-      "source": ["SRC-WIKT-SWADESH"],
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
       "contributor": "PangwaliLang Research Compilation",
       "verification_status": "verified",
       "license": "CC BY-SA 4.0",
       "collection_date": "2026-12-18",
       "verification_history": [
-        {"date": "2026-12-18", "actor": "research_audit", "status": "verified", "note": "Attested in Wiktionary Pangwali Swadesh list."}
-      ]
+        {
+          "date": "2026-12-18",
+          "actor": "research_audit",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pangwali Swadesh list."
+        }
+      ],
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": []
     },
     {
       "id": "PANG-000035",
@@ -1002,24 +1523,43 @@
       "ipa": null,
       "part_of_speech": "quantifier",
       "meanings": {
-        "english": ["all"],
+        "english": [
+          "all"
+        ],
         "hindi": [],
         "urdu": []
       },
       "definition": "All.",
       "examples": [],
-      "dialect": ["general"],
+      "dialect": [
+        "general"
+      ],
       "semantic_category": "numbers_mathematics",
-      "variants": ["सोभ", "सब", "sobh", "sab"],
+      "variants": [
+        "सोभ",
+        "सब",
+        "sobh",
+        "sab"
+      ],
       "etymology": null,
-      "source": ["SRC-WIKT-SWADESH"],
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
       "contributor": "PangwaliLang Research Compilation",
       "verification_status": "verified",
       "license": "CC BY-SA 4.0",
       "collection_date": "2026-12-18",
       "verification_history": [
-        {"date": "2026-12-18", "actor": "research_audit", "status": "verified", "note": "Attested in Wiktionary Pangwali Swadesh list."}
-      ]
+        {
+          "date": "2026-12-18",
+          "actor": "research_audit",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pangwali Swadesh list."
+        }
+      ],
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": []
     },
     {
       "id": "PANG-000036",
@@ -1031,24 +1571,41 @@
       "ipa": null,
       "part_of_speech": "quantifier",
       "meanings": {
-        "english": ["many"],
+        "english": [
+          "many"
+        ],
         "hindi": [],
         "urdu": []
       },
       "definition": "Many.",
       "examples": [],
-      "dialect": ["general"],
+      "dialect": [
+        "general"
+      ],
       "semantic_category": "numbers_mathematics",
-      "variants": ["ती", "tī"],
+      "variants": [
+        "ती",
+        "tī"
+      ],
       "etymology": null,
-      "source": ["SRC-WIKT-SWADESH"],
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
       "contributor": "PangwaliLang Research Compilation",
       "verification_status": "verified",
       "license": "CC BY-SA 4.0",
       "collection_date": "2026-12-18",
       "verification_history": [
-        {"date": "2026-12-18", "actor": "research_audit", "status": "verified", "note": "Attested in Wiktionary Pangwali Swadesh list."}
-      ]
+        {
+          "date": "2026-12-18",
+          "actor": "research_audit",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pangwali Swadesh list."
+        }
+      ],
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": []
     },
     {
       "id": "PANG-000037",
@@ -1060,24 +1617,38 @@
       "ipa": null,
       "part_of_speech": "quantifier",
       "meanings": {
-        "english": ["some"],
+        "english": [
+          "some"
+        ],
         "hindi": [],
         "urdu": []
       },
       "definition": "Some.",
       "examples": [],
-      "dialect": ["general"],
+      "dialect": [
+        "general"
+      ],
       "semantic_category": "numbers_mathematics",
       "variants": [],
       "etymology": null,
-      "source": ["SRC-WIKT-SWADESH"],
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
       "contributor": "PangwaliLang Research Compilation",
       "verification_status": "verified",
       "license": "CC BY-SA 4.0",
       "collection_date": "2026-12-18",
       "verification_history": [
-        {"date": "2026-12-18", "actor": "research_audit", "status": "verified", "note": "Attested in Wiktionary Pangwali Swadesh list."}
-      ]
+        {
+          "date": "2026-12-18",
+          "actor": "research_audit",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pangwali Swadesh list."
+        }
+      ],
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": []
     },
     {
       "id": "PANG-000038",
@@ -1089,24 +1660,38 @@
       "ipa": null,
       "part_of_speech": "quantifier",
       "meanings": {
-        "english": ["few"],
+        "english": [
+          "few"
+        ],
         "hindi": [],
         "urdu": []
       },
       "definition": "Few.",
       "examples": [],
-      "dialect": ["general"],
+      "dialect": [
+        "general"
+      ],
       "semantic_category": "numbers_mathematics",
       "variants": [],
       "etymology": null,
-      "source": ["SRC-WIKT-SWADESH"],
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
       "contributor": "PangwaliLang Research Compilation",
       "verification_status": "verified",
       "license": "CC BY-SA 4.0",
       "collection_date": "2026-12-18",
       "verification_history": [
-        {"date": "2026-12-18", "actor": "research_audit", "status": "verified", "note": "Attested in Wiktionary Pangwali Swadesh list."}
-      ]
+        {
+          "date": "2026-12-18",
+          "actor": "research_audit",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pangwali Swadesh list."
+        }
+      ],
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": []
     },
     {
       "id": "PANG-000039",
@@ -1118,24 +1703,38 @@
       "ipa": null,
       "part_of_speech": "determiner",
       "meanings": {
-        "english": ["other"],
+        "english": [
+          "other"
+        ],
         "hindi": [],
         "urdu": []
       },
       "definition": "Other, another.",
       "examples": [],
-      "dialect": ["general"],
+      "dialect": [
+        "general"
+      ],
       "semantic_category": "daily_conversation",
       "variants": [],
       "etymology": null,
-      "source": ["SRC-WIKT-SWADESH"],
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
       "contributor": "PangwaliLang Research Compilation",
       "verification_status": "verified",
       "license": "CC BY-SA 4.0",
       "collection_date": "2026-12-18",
       "verification_history": [
-        {"date": "2026-12-18", "actor": "research_audit", "status": "verified", "note": "Attested in Wiktionary Pangwali Swadesh list."}
-      ]
+        {
+          "date": "2026-12-18",
+          "actor": "research_audit",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pangwali Swadesh list."
+        }
+      ],
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": []
     },
     {
       "id": "PANG-000040",
@@ -1147,24 +1746,38 @@
       "ipa": null,
       "part_of_speech": "pronoun",
       "meanings": {
-        "english": ["I"],
+        "english": [
+          "I"
+        ],
         "hindi": [],
         "urdu": []
       },
       "definition": "First-person singular pronoun ('I').",
       "examples": [],
-      "dialect": ["general"],
+      "dialect": [
+        "general"
+      ],
       "semantic_category": "daily_conversation",
       "variants": [],
       "etymology": null,
-      "source": ["SRC-WIKT-SWADESH"],
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
       "contributor": "PangwaliLang Research Compilation",
       "verification_status": "verified",
       "license": "CC BY-SA 4.0",
       "collection_date": "2026-12-18",
       "verification_history": [
-        {"date": "2026-12-18", "actor": "research_audit", "status": "verified", "note": "Attested in Wiktionary Pahari Swadesh lists."}
-      ]
+        {
+          "date": "2026-12-18",
+          "actor": "research_audit",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pahari Swadesh lists."
+        }
+      ],
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": []
     },
     {
       "id": "PANG-000041",
@@ -1176,24 +1789,38 @@
       "ipa": null,
       "part_of_speech": "pronoun",
       "meanings": {
-        "english": ["you (singular)"],
+        "english": [
+          "you (singular)"
+        ],
         "hindi": [],
         "urdu": []
       },
       "definition": "Second-person singular pronoun ('you').",
       "examples": [],
-      "dialect": ["general"],
+      "dialect": [
+        "general"
+      ],
       "semantic_category": "daily_conversation",
       "variants": [],
       "etymology": null,
-      "source": ["SRC-WIKT-SWADESH"],
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
       "contributor": "PangwaliLang Research Compilation",
       "verification_status": "verified",
       "license": "CC BY-SA 4.0",
       "collection_date": "2026-12-18",
       "verification_history": [
-        {"date": "2026-12-18", "actor": "research_audit", "status": "verified", "note": "Attested in Wiktionary Pahari Swadesh lists."}
-      ]
+        {
+          "date": "2026-12-18",
+          "actor": "research_audit",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pahari Swadesh lists."
+        }
+      ],
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": []
     },
     {
       "id": "PANG-000042",
@@ -1205,24 +1832,38 @@
       "ipa": null,
       "part_of_speech": "pronoun",
       "meanings": {
-        "english": ["we"],
+        "english": [
+          "we"
+        ],
         "hindi": [],
         "urdu": []
       },
       "definition": "First-person plural pronoun ('we').",
       "examples": [],
-      "dialect": ["general"],
+      "dialect": [
+        "general"
+      ],
       "semantic_category": "daily_conversation",
       "variants": [],
       "etymology": null,
-      "source": ["SRC-WIKT-SWADESH"],
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
       "contributor": "PangwaliLang Research Compilation",
       "verification_status": "verified",
       "license": "CC BY-SA 4.0",
       "collection_date": "2026-12-18",
       "verification_history": [
-        {"date": "2026-12-18", "actor": "research_audit", "status": "verified", "note": "Attested in Wiktionary Pahari Swadesh lists."}
-      ]
+        {
+          "date": "2026-12-18",
+          "actor": "research_audit",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pahari Swadesh lists."
+        }
+      ],
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": []
     },
     {
       "id": "PANG-000043",
@@ -1234,24 +1875,39 @@
       "ipa": null,
       "part_of_speech": "postposition",
       "meanings": {
-        "english": ["by", "with (instrumental case marker)"],
+        "english": [
+          "by",
+          "with (instrumental case marker)"
+        ],
         "hindi": [],
         "urdu": []
       },
       "definition": "Instrumental postposition / case marker.",
       "examples": [],
-      "dialect": ["general"],
+      "dialect": [
+        "general"
+      ],
       "semantic_category": "daily_conversation",
       "variants": [],
       "etymology": null,
-      "source": ["SRC-WIKI-PANGWALI"],
+      "source": [
+        "SRC-WIKI-PANGWALI"
+      ],
       "contributor": "PangwaliLang Research Compilation",
       "verification_status": "verified",
       "license": "CC BY-SA 4.0",
       "collection_date": "2026-12-18",
       "verification_history": [
-        {"date": "2026-12-18", "actor": "research_audit", "status": "verified", "note": "Attested in Wikipedia Pangwali language grammar section."}
-      ]
+        {
+          "date": "2026-12-18",
+          "actor": "research_audit",
+          "status": "verified",
+          "note": "Attested in Wikipedia Pangwali language grammar section."
+        }
+      ],
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": []
     },
     {
       "id": "PANG-000044",
@@ -1263,24 +1919,39 @@
       "ipa": null,
       "part_of_speech": "postposition",
       "meanings": {
-        "english": ["by", "with (instrumental case marker)"],
+        "english": [
+          "by",
+          "with (instrumental case marker)"
+        ],
         "hindi": [],
         "urdu": []
       },
       "definition": "Instrumental postposition / case marker.",
       "examples": [],
-      "dialect": ["general"],
+      "dialect": [
+        "general"
+      ],
       "semantic_category": "daily_conversation",
       "variants": [],
       "etymology": null,
-      "source": ["SRC-WIKI-PANGWALI"],
+      "source": [
+        "SRC-WIKI-PANGWALI"
+      ],
       "contributor": "PangwaliLang Research Compilation",
       "verification_status": "verified",
       "license": "CC BY-SA 4.0",
       "collection_date": "2026-12-18",
       "verification_history": [
-        {"date": "2026-12-18", "actor": "research_audit", "status": "verified", "note": "Attested in Wikipedia Pangwali language grammar section."}
-      ]
+        {
+          "date": "2026-12-18",
+          "actor": "research_audit",
+          "status": "verified",
+          "note": "Attested in Wikipedia Pangwali language grammar section."
+        }
+      ],
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": []
     },
     {
       "id": "PANG-000045",
@@ -1292,24 +1963,39 @@
       "ipa": null,
       "part_of_speech": "postposition",
       "meanings": {
-        "english": ["by", "with (instrumental case marker)"],
+        "english": [
+          "by",
+          "with (instrumental case marker)"
+        ],
         "hindi": [],
         "urdu": []
       },
       "definition": "Instrumental postposition / case marker.",
       "examples": [],
-      "dialect": ["general"],
+      "dialect": [
+        "general"
+      ],
       "semantic_category": "daily_conversation",
       "variants": [],
       "etymology": null,
-      "source": ["SRC-WIKI-PANGWALI"],
+      "source": [
+        "SRC-WIKI-PANGWALI"
+      ],
       "contributor": "PangwaliLang Research Compilation",
       "verification_status": "verified",
       "license": "CC BY-SA 4.0",
       "collection_date": "2026-12-18",
       "verification_history": [
-        {"date": "2026-12-18", "actor": "research_audit", "status": "verified", "note": "Attested in Wikipedia Pangwali language grammar section."}
-      ]
+        {
+          "date": "2026-12-18",
+          "actor": "research_audit",
+          "status": "verified",
+          "note": "Attested in Wikipedia Pangwali language grammar section."
+        }
+      ],
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": []
     },
     {
       "id": "PANG-000046",
@@ -1321,24 +2007,39 @@
       "ipa": null,
       "part_of_speech": "postposition",
       "meanings": {
-        "english": ["to", "for (dative case marker)"],
+        "english": [
+          "to",
+          "for (dative case marker)"
+        ],
         "hindi": [],
         "urdu": []
       },
       "definition": "Dative postposition / case marker.",
       "examples": [],
-      "dialect": ["general"],
+      "dialect": [
+        "general"
+      ],
       "semantic_category": "daily_conversation",
       "variants": [],
       "etymology": null,
-      "source": ["SRC-WIKI-PANGWALI"],
+      "source": [
+        "SRC-WIKI-PANGWALI"
+      ],
       "contributor": "PangwaliLang Research Compilation",
       "verification_status": "verified",
       "license": "CC BY-SA 4.0",
       "collection_date": "2026-12-18",
       "verification_history": [
-        {"date": "2026-12-18", "actor": "research_audit", "status": "verified", "note": "Attested in Wikipedia Pangwali language grammar section."}
-      ]
+        {
+          "date": "2026-12-18",
+          "actor": "research_audit",
+          "status": "verified",
+          "note": "Attested in Wikipedia Pangwali language grammar section."
+        }
+      ],
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": []
     },
     {
       "id": "PANG-000047",
@@ -1350,24 +2051,44 @@
       "ipa": null,
       "part_of_speech": "postposition",
       "meanings": {
-        "english": ["from (ablative case marker)"],
+        "english": [
+          "from (ablative case marker)"
+        ],
         "hindi": [],
         "urdu": []
       },
       "definition": "Ablative postposition / case marker.",
       "examples": [],
-      "dialect": ["general"],
+      "dialect": [
+        "general"
+      ],
       "semantic_category": "daily_conversation",
-      "variants": ["पुटा", "बुटा", "puṭā", "buṭā"],
+      "variants": [
+        "पुटा",
+        "बुटा",
+        "puṭā",
+        "buṭā"
+      ],
       "etymology": null,
-      "source": ["SRC-WIKI-PANGWALI"],
+      "source": [
+        "SRC-WIKI-PANGWALI"
+      ],
       "contributor": "PangwaliLang Research Compilation",
       "verification_status": "verified",
       "license": "CC BY-SA 4.0",
       "collection_date": "2026-12-18",
       "verification_history": [
-        {"date": "2026-12-18", "actor": "research_audit", "status": "verified", "note": "Attested in Wikipedia Pangwali language grammar section."}
-      ]
+        {
+          "date": "2026-12-18",
+          "actor": "research_audit",
+          "status": "verified",
+          "note": "Attested in Wikipedia Pangwali language grammar section."
+        }
+      ],
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": [],
+      "audit_notes": "Variant बुटा (buṭā) is homographic with PANG-000011 variant बुटा (tree); needs native-speaker disambiguation."
     },
     {
       "id": "PANG-000048",
@@ -1379,23 +2100,558 @@
       "ipa": null,
       "part_of_speech": "noun",
       "meanings": {
-        "english": ["precious gems", "precious jewels"],
+        "english": [
+          "precious gems",
+          "precious jewels"
+        ],
         "hindi": [],
         "urdu": []
       },
       "definition": "Precious gems or jewels; also used metaphorically as the title of the Pangwali idioms and proverbs collection.",
       "examples": [],
-      "dialect": ["general"],
+      "dialect": [
+        "general"
+      ],
       "semantic_category": "idioms_expressions",
       "variants": [],
       "etymology": null,
-      "source": ["SRC-MANIHELU"],
+      "source": [
+        "SRC-MANIHELU"
+      ],
       "contributor": "PangwaliLang Research Compilation",
       "verification_status": "verified",
       "license": "Attribution / Cultural Reference",
       "collection_date": "2026-12-18",
       "verification_history": [
-        {"date": "2026-12-18", "actor": "research_audit", "status": "verified", "note": "Attested in Manihelu publication metadata on pangi.in."}
+        {
+          "date": "2026-12-18",
+          "actor": "research_audit",
+          "status": "verified",
+          "note": "Attested in Manihelu publication metadata on pangi.in."
+        }
+      ],
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": []
+    },
+    {
+      "id": "PANG-000049",
+      "headword": "छोड़ि",
+      "native_spelling": "छोड़ि",
+      "devanagari": "छोड़ि",
+      "takri": null,
+      "romanization": "choṛi",
+      "ipa": null,
+      "part_of_speech": "noun",
+      "meanings": {
+        "english": [
+          "skin"
+        ],
+        "hindi": [],
+        "urdu": []
+      },
+      "definition": "Skin.",
+      "examples": [],
+      "dialect": [
+        "general"
+      ],
+      "semantic_category": "human_body",
+      "variants": [],
+      "etymology": null,
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
+      "contributor": "PangwaliLang Research Compilation",
+      "verification_status": "verified",
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": [],
+      "license": "CC BY-SA 4.0",
+      "collection_date": "2026-12-18",
+      "verification_history": [
+        {
+          "date": "2026-12-18",
+          "actor": "phase9_research_expansion",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pangwali Swadesh list."
+        }
+      ]
+    },
+    {
+      "id": "PANG-000050",
+      "headword": "पुछिड़",
+      "native_spelling": "पुछिड़",
+      "devanagari": "पुछिड़",
+      "takri": null,
+      "romanization": "puchiṛ",
+      "ipa": null,
+      "part_of_speech": "noun",
+      "meanings": {
+        "english": [
+          "tail"
+        ],
+        "hindi": [],
+        "urdu": []
+      },
+      "definition": "Tail.",
+      "examples": [],
+      "dialect": [
+        "general"
+      ],
+      "semantic_category": "animals",
+      "variants": [],
+      "etymology": null,
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
+      "contributor": "PangwaliLang Research Compilation",
+      "verification_status": "verified",
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": [],
+      "license": "CC BY-SA 4.0",
+      "collection_date": "2026-12-18",
+      "verification_history": [
+        {
+          "date": "2026-12-18",
+          "actor": "phase9_research_expansion",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pangwali Swadesh list."
+        }
+      ]
+    },
+    {
+      "id": "PANG-000051",
+      "headword": "झसुड़",
+      "native_spelling": "झसुड़",
+      "devanagari": "झसुड़",
+      "takri": null,
+      "romanization": "jhasuṛ",
+      "ipa": null,
+      "part_of_speech": "noun",
+      "meanings": {
+        "english": [
+          "hair (of women)"
+        ],
+        "hindi": [],
+        "urdu": []
+      },
+      "definition": "Hair (specifically of women, per Swadesh list note).",
+      "examples": [],
+      "dialect": [
+        "general"
+      ],
+      "semantic_category": "human_body",
+      "variants": [],
+      "etymology": null,
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
+      "contributor": "PangwaliLang Research Compilation",
+      "verification_status": "verified",
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": [],
+      "license": "CC BY-SA 4.0",
+      "collection_date": "2026-12-18",
+      "verification_history": [
+        {
+          "date": "2026-12-18",
+          "actor": "phase9_research_expansion",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pangwali Swadesh list."
+        }
+      ]
+    },
+    {
+      "id": "PANG-000052",
+      "headword": "मार",
+      "native_spelling": "मार",
+      "devanagari": "मार",
+      "takri": null,
+      "romanization": "mār",
+      "ipa": null,
+      "part_of_speech": "verb",
+      "meanings": {
+        "english": [
+          "to kill",
+          "kill"
+        ],
+        "hindi": [],
+        "urdu": []
+      },
+      "definition": "To kill (verbal root/stem).",
+      "examples": [],
+      "dialect": [
+        "general"
+      ],
+      "semantic_category": "health_wellbeing",
+      "variants": [],
+      "etymology": null,
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
+      "contributor": "PangwaliLang Research Compilation",
+      "verification_status": "verified",
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": [],
+      "license": "CC BY-SA 4.0",
+      "collection_date": "2026-12-18",
+      "verification_history": [
+        {
+          "date": "2026-12-18",
+          "actor": "phase9_research_expansion",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pangwali Swadesh list entry 110."
+        }
+      ]
+    },
+    {
+      "id": "PANG-000053",
+      "headword": "हन्ठ",
+      "native_spelling": "हन्ठ",
+      "devanagari": "हन्ठ",
+      "takri": null,
+      "romanization": "hanṭh",
+      "ipa": null,
+      "part_of_speech": "verb",
+      "meanings": {
+        "english": [
+          "to walk",
+          "walk"
+        ],
+        "hindi": [],
+        "urdu": []
+      },
+      "definition": "To walk (verbal root/stem).",
+      "examples": [],
+      "dialect": [
+        "general"
+      ],
+      "semantic_category": "travel_transportation",
+      "variants": [],
+      "etymology": null,
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
+      "contributor": "PangwaliLang Research Compilation",
+      "verification_status": "verified",
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": [],
+      "license": "CC BY-SA 4.0",
+      "collection_date": "2026-12-18",
+      "verification_history": [
+        {
+          "date": "2026-12-18",
+          "actor": "phase9_research_expansion",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pangwali Swadesh list entry 121."
+        }
+      ]
+    },
+    {
+      "id": "PANG-000054",
+      "headword": "मांसू",
+      "native_spelling": "मांसू",
+      "devanagari": "मांसू",
+      "takri": null,
+      "romanization": "mānsū",
+      "ipa": null,
+      "part_of_speech": "noun",
+      "meanings": {
+        "english": [
+          "meat"
+        ],
+        "hindi": [],
+        "urdu": []
+      },
+      "definition": "Meat, flesh.",
+      "examples": [],
+      "dialect": [
+        "general"
+      ],
+      "semantic_category": "food_cooking",
+      "variants": [],
+      "etymology": null,
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
+      "contributor": "PangwaliLang Research Compilation",
+      "verification_status": "verified",
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": [],
+      "license": "CC BY-SA 4.0",
+      "collection_date": "2026-12-18",
+      "verification_history": [
+        {
+          "date": "2026-12-18",
+          "actor": "phase9_research_expansion",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pangwali Swadesh list."
+        }
+      ]
+    },
+    {
+      "id": "PANG-000055",
+      "headword": "मुन्झ",
+      "native_spelling": "मुन्झ",
+      "devanagari": "मुन्झ",
+      "takri": null,
+      "romanization": "munjh",
+      "ipa": null,
+      "part_of_speech": "noun",
+      "meanings": {
+        "english": [
+          "fat",
+          "grease"
+        ],
+        "hindi": [],
+        "urdu": []
+      },
+      "definition": "Fat, grease.",
+      "examples": [],
+      "dialect": [
+        "general"
+      ],
+      "semantic_category": "food_cooking",
+      "variants": [],
+      "etymology": null,
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
+      "contributor": "PangwaliLang Research Compilation",
+      "verification_status": "verified",
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": [],
+      "license": "CC BY-SA 4.0",
+      "collection_date": "2026-12-18",
+      "verification_history": [
+        {
+          "date": "2026-12-18",
+          "actor": "phase9_research_expansion",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pangwali Swadesh list."
+        }
+      ]
+    },
+    {
+      "id": "PANG-000056",
+      "headword": "शुके",
+      "native_spelling": "शुके",
+      "devanagari": "शुके",
+      "takri": null,
+      "romanization": "śuke",
+      "ipa": null,
+      "part_of_speech": "adjective",
+      "meanings": {
+        "english": [
+          "dry"
+        ],
+        "hindi": [],
+        "urdu": []
+      },
+      "definition": "Dry.",
+      "examples": [],
+      "dialect": [
+        "general"
+      ],
+      "semantic_category": "nature_environment",
+      "variants": [],
+      "etymology": null,
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
+      "contributor": "PangwaliLang Research Compilation",
+      "verification_status": "verified",
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": [],
+      "license": "CC BY-SA 4.0",
+      "collection_date": "2026-12-18",
+      "verification_history": [
+        {
+          "date": "2026-12-18",
+          "actor": "phase9_research_expansion",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pangwali Swadesh list."
+        }
+      ]
+    },
+    {
+      "id": "PANG-000057",
+      "headword": "सम्हाई",
+      "native_spelling": "सम्हाई",
+      "devanagari": "सम्हाई",
+      "takri": null,
+      "romanization": "samhāī",
+      "ipa": null,
+      "part_of_speech": "adjective",
+      "meanings": {
+        "english": [
+          "full"
+        ],
+        "hindi": [],
+        "urdu": []
+      },
+      "definition": "Full.",
+      "examples": [],
+      "dialect": [
+        "general"
+      ],
+      "semantic_category": "numbers_mathematics",
+      "variants": [],
+      "etymology": null,
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
+      "contributor": "PangwaliLang Research Compilation",
+      "verification_status": "verified",
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": [],
+      "license": "CC BY-SA 4.0",
+      "collection_date": "2026-12-18",
+      "verification_history": [
+        {
+          "date": "2026-12-18",
+          "actor": "phase9_research_expansion",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pangwali Swadesh list."
+        }
+      ]
+    },
+    {
+      "id": "PANG-000058",
+      "headword": "जिआंणु",
+      "native_spelling": "जिआंणु",
+      "devanagari": "जिआंणु",
+      "takri": null,
+      "romanization": "jiā̃ṇu",
+      "ipa": null,
+      "part_of_speech": "noun",
+      "meanings": {
+        "english": [
+          "knee"
+        ],
+        "hindi": [],
+        "urdu": []
+      },
+      "definition": "Knee.",
+      "examples": [],
+      "dialect": [
+        "general"
+      ],
+      "semantic_category": "human_body",
+      "variants": [],
+      "etymology": null,
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
+      "contributor": "PangwaliLang Research Compilation",
+      "verification_status": "verified",
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": [],
+      "license": "CC BY-SA 4.0",
+      "collection_date": "2026-12-18",
+      "verification_history": [
+        {
+          "date": "2026-12-18",
+          "actor": "phase9_research_expansion",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pangwali Swadesh list."
+        }
+      ]
+    },
+    {
+      "id": "PANG-000059",
+      "headword": "हेर",
+      "native_spelling": "हेर",
+      "devanagari": "हेर",
+      "takri": null,
+      "romanization": "her",
+      "ipa": null,
+      "part_of_speech": "verb",
+      "meanings": {
+        "english": [
+          "to bite",
+          "bite"
+        ],
+        "hindi": [],
+        "urdu": []
+      },
+      "definition": "To bite (verbal root/stem).",
+      "examples": [],
+      "dialect": [
+        "general"
+      ],
+      "semantic_category": "animals",
+      "variants": [],
+      "etymology": null,
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
+      "contributor": "PangwaliLang Research Compilation",
+      "verification_status": "verified",
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": [],
+      "license": "CC BY-SA 4.0",
+      "collection_date": "2026-12-18",
+      "verification_history": [
+        {
+          "date": "2026-12-18",
+          "actor": "phase9_research_expansion",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pangwali Swadesh list."
+        }
+      ]
+    },
+    {
+      "id": "PANG-000060",
+      "headword": "ब्यु",
+      "native_spelling": "ब्यु",
+      "devanagari": "ब्यु",
+      "takri": null,
+      "romanization": "byū",
+      "ipa": null,
+      "part_of_speech": "noun",
+      "meanings": {
+        "english": [
+          "seed"
+        ],
+        "hindi": [],
+        "urdu": []
+      },
+      "definition": "Seed.",
+      "examples": [],
+      "dialect": [
+        "general"
+      ],
+      "semantic_category": "plants_trees",
+      "variants": [],
+      "etymology": null,
+      "source": [
+        "SRC-WIKT-SWADESH"
+      ],
+      "contributor": "PangwaliLang Research Compilation",
+      "verification_status": "verified",
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false,
+      "community_reviews": [],
+      "license": "CC BY-SA 4.0",
+      "collection_date": "2026-12-18",
+      "verification_history": [
+        {
+          "date": "2026-12-18",
+          "actor": "phase9_research_expansion",
+          "status": "verified",
+          "note": "Attested in Wiktionary Pahari Swadesh lists (Pangwali)."
+        }
       ]
     }
   ]

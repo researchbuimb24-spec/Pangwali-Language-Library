@@ -5,7 +5,7 @@ from __future__ import annotations
 from pathlib import Path
 from typing import Any
 
-from pangwalilang.storage import default_data_dir, load_json
+from pangwalilang.storage import default_data_dir, load_json_optional
 
 
 class CultureArchive:
@@ -13,8 +13,8 @@ class CultureArchive:
 
     def __init__(self, data_dir: Path | None = None) -> None:
         self.data_dir = data_dir or default_data_dir()
-        self._entries: list[dict[str, Any]] = load_json(
-            self.data_dir / "culture" / "cultural_heritage.json"
+        self._entries: list[dict[str, Any]] = load_json_optional(
+            self.data_dir / "culture" / "cultural_heritage.json", {"entries": []}
         ).get("entries", [])
 
     def list_all(self) -> list[dict[str, Any]]:

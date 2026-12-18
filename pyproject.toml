@@ -1,33 +1,39 @@
 [build-system]
-requires = ["setuptools>=68.0", "wheel"]
+requires = ["setuptools>=77.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "pangwalilang"
 version = "0.1.0"
-description = "Digital language preservation, research, and computational library for the Pangwali language (ISO 639-3: pgg)"
+description = "Developer-first digital language preservation, research, and computational Python library for Pangwali (ISO 639-3: pgg)"
 readme = "README.md"
 requires-python = ">=3.10"
-license = {text = "MIT"}
+license = "MIT"
+license-files = ["LICENSE"]
 authors = [
   {name = "PangwaliLang Contributors"}
 ]
 keywords = ["pangwali", "pgg", "western-pahari", "himachal-pradesh", "language-preservation", "nlp", "linguistics"]
 classifiers = [
   "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
   "Intended Audience :: Science/Research",
   "Intended Audience :: Education",
-  "License :: OSI Approved :: MIT License",
   "Programming Language :: Python :: 3",
   "Programming Language :: Python :: 3.10",
   "Programming Language :: Python :: 3.11",
   "Programming Language :: Python :: 3.12",
   "Topic :: Text Processing :: Linguistic",
+  "Typing :: Typed",
 ]
 dependencies = []
 
 [project.optional-dependencies]
 dev = ["pytest>=7.0"]
+
+[project.urls]
+Documentation = "https://github.com/pangwalilang/pangwalilang#readme"
+Repository = "https://github.com/pangwalilang/pangwalilang"
 
 [project.scripts]
 pangwalilang = "pangwalilang.cli:main"
@@ -35,6 +41,9 @@ pangwalilang = "pangwalilang.cli:main"
 [tool.setuptools.packages.find]
 where = ["."]
 include = ["pangwalilang*"]
+
+[tool.setuptools.package-data]
+pangwalilang = ["py.typed", "web/*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

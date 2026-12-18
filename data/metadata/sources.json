@@ -25,13 +25,46 @@
     {
       "id": "SRC-NAYAK-2011",
       "title": "Introductory Pangwali Grammar (प्रारंभिक पंगवाड़ी व्याकरण)",
-      "author": "Binaya Sundar Nayak",
+      "author": "Binaya Sundar Nayak, Parmas",
       "year": 2011,
-      "publisher": "Pangi language documentation initiative",
+      "publisher": "Pangiteam / Pangi language documentation initiative",
       "url": "https://pangi.in",
       "license": "All Rights Reserved (Reference Citation Only)",
       "redistributable": false,
       "notes": "First dedicated introductory grammar of Pangwali, focused primarily on the Killari dialect using an inductive approach in Hindi."
+    },
+    {
+      "id": "SRC-NAYAK-PHON-2010",
+      "title": "A write-up on Pangwali Phonology",
+      "author": "Binaya Nayak, Dhanujay, Rosy",
+      "year": 2010,
+      "publisher": "LDLP / Field Linguistics Documentation",
+      "url": "https://pangi.in",
+      "license": "Academic Reference Citation Only",
+      "redistributable": false,
+      "notes": "Field write-up analyzing Pangwali phonemic inventory, segmental features, and sound system."
+    },
+    {
+      "id": "SRC-NAYAK-GRAM-2010",
+      "title": "Pangwali Grammar write-up",
+      "author": "Binaya Nayak, Dhanujay, Rosy",
+      "year": 2010,
+      "publisher": "LDLP / Field Linguistics Documentation",
+      "url": "https://pangi.in",
+      "license": "Academic Reference Citation Only",
+      "redistributable": false,
+      "notes": "Descriptive write-up on Pangwali morphology, light verbs, and syntax."
+    },
+    {
+      "id": "SRC-NAYAK-NUM-2018",
+      "title": "Pangwali, Himachal Pradesh, India (Numeral Systems of the World's Languages)",
+      "author": "Binaya Nayak",
+      "year": 2018,
+      "publisher": "Numeral Systems of the World's Languages",
+      "url": "https://mpi-lingweb.shh.mpg.de/numeral/",
+      "license": "Academic Reference Citation Only",
+      "redistributable": false,
+      "notes": "Cross-linguistic documentation of the Pangwali numeral system."
     },
     {
       "id": "SRC-WIKT-SWADESH",

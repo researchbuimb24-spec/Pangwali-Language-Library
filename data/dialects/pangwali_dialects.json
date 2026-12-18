@@ -13,7 +13,9 @@
       "contact_influences": "Greater contact with Hindi and administrative/non-Pangwali visitors compared to upper valley belts.",
       "boundary_certainty": "center_identified_isoglosses_unmapped",
       "source": ["SRC-WIKI-PANGWALI", "SRC-NAYAK-2011", "SRC-PANGI-IN"],
-      "verification_status": "verified"
+      "verification_status": "verified",
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false
     },
     {
       "dialect_id": "sach",
@@ -24,7 +26,9 @@
       "contact_influences": "High-altitude winter isolation preserved archaic morphology and phonology.",
       "boundary_certainty": "center_identified_isoglosses_unmapped",
       "source": ["SRC-WIKI-PANGWALI", "SRC-PANGI-IN"],
-      "verification_status": "verified"
+      "verification_status": "verified",
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false
     },
     {
       "dialect_id": "purthi",
@@ -35,7 +39,9 @@
       "contact_influences": "Historical trade and geographic proximity toward Paddar and Bhadarwah.",
       "boundary_certainty": "center_identified_isoglosses_unmapped",
       "source": ["SRC-WIKI-PANGWALI", "SRC-PANGI-IN"],
-      "verification_status": "verified"
+      "verification_status": "verified",
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false
     },
     {
       "dialect_id": "dharwasi",
@@ -46,7 +52,9 @@
       "contact_influences": "Proximity to outer Chamba Western Pahari varieties.",
       "boundary_certainty": "center_identified_isoglosses_unmapped",
       "source": ["SRC-WIKI-PANGWALI", "SRC-PANGI-IN"],
-      "verification_status": "verified"
+      "verification_status": "verified",
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false
     }
   ],
   "related_neighboring_languages": [
@@ -58,6 +66,16 @@
     {
       "name": "Bhadarwahi",
       "lexical_similarity": "approx. 75% (high mutual intelligibility)",
+      "source": ["SRC-WIKI-PANGWALI"]
+    },
+    {
+      "name": "Siraji and Bhalesi",
+      "lexical_similarity": "approx. 50-55%",
+      "source": ["SRC-WIKI-PANGWALI"]
+    },
+    {
+      "name": "Kangri and Kullu Pahari",
+      "lexical_similarity": "approx. 22-27%",
       "source": ["SRC-WIKI-PANGWALI"]
     },
     {

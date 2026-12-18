@@ -7,7 +7,7 @@ from typing import Any
 
 from pangwalilang.dictionary import PangwaliDictionary
 from pangwalilang.morphology import MorphologyAnalyzer
-from pangwalilang.storage import default_data_dir, load_json
+from pangwalilang.storage import default_data_dir, load_json_optional
 
 
 class GrammarReference:
@@ -15,8 +15,8 @@ class GrammarReference:
 
     def __init__(self, data_dir: Path | None = None, dictionary: PangwaliDictionary | None = None) -> None:
         self.data_dir = data_dir or default_data_dir()
-        self._rules: list[dict[str, Any]] = load_json(
-            self.data_dir / "grammar" / "pangwali_grammar.json"
+        self._rules: list[dict[str, Any]] = load_json_optional(
+            self.data_dir / "grammar" / "pangwali_grammar.json", {"rules": []}
         ).get("rules", [])
         self._analyzer = MorphologyAnalyzer(dictionary=dictionary or PangwaliDictionary(data_dir=self.data_dir))
 

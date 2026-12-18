@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parent.parent
 def test_dictionary_validates_cleanly():
     report = validate_dictionary(ROOT / "data")
     assert report.is_valid, f"Validation errors: {report.errors}"
-    assert report.checked_records == 48
+    assert report.checked_records == 60
     assert report.duplicate_groups == []
 
 
@@ -41,8 +41,8 @@ def test_dictionary_stats_do_not_inflate():
     d = PangwaliDictionary(ROOT / "data")
     try:
         stats = d.stats()
-        assert stats["verified_entries"] == 48
-        assert stats["unique_headwords"] == 48
+        assert stats["verified_entries"] == 60
+        assert stats["unique_headwords"] == 60
         assert stats["unverified_community_entries"] == 0
         assert stats["total_meanings"] > stats["verified_entries"]
     finally:

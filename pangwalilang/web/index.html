@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PangwaliLang — Digital Language Preservation &amp; Research Portal</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" data-route="home">
+        <span class="brand-mark" aria-hidden="true">𑚞</span>
+        <span class="brand-text">
+          <strong>PangwaliLang</strong>
+          <small>पंगवाड़ी · ISO 639-3: pgg</small>
+        </span>
+      </a>
+      <button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" type="button">
+        Menu
+      </button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+        <a href="#home" data-route="home">Home</a>
+        <a href="#dictionary" data-route="dictionary">Dictionary</a>
+        <a href="#scripts" data-route="scripts">Scripts &amp; Translation</a>
+        <a href="#dialects" data-route="dialects">Dialects</a>
+        <a href="#grammar" data-route="grammar">Grammar</a>
+        <a href="#heritage" data-route="heritage">Literature &amp; Heritage</a>
+        <a href="#contribute" data-route="contribute">Contribute</a>
+        <a href="#research" data-route="research">Research</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container main-shell">
+    <div id="live-status" class="sr-only" aria-live="polite"></div>
+
+    <!-- HOME VIEW -->
+    <section id="view-home" class="view active" data-view="home">
+      <div class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Pangi Valley · Chamba, Himachal Pradesh · Western Pahari (pgg)</p>
+          <h1>Preserving Pangwali. Connecting Generations.</h1>
+          <p class="lead">
+            An open, source-attributed digital language preservation library and research workspace for the
+            <strong>Pangwali</strong> language (<span lang="hi">पंगवाड़ी</span> / <span class="takri">𑚞𑚫𑚌𑚦𑚭𑚪𑚯</span>),
+            grounded strictly in verified linguistic documentation and community stewardship.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#dictionary" data-route="dictionary">Explore Dictionary</a>
+            <a class="btn btn-secondary" href="#contribute" data-route="contribute">Contribute Knowledge</a>
+            <a class="btn btn-ghost" href="#research" data-route="research">Researcher Workspace</a>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="Live corpus honesty summary">
+          <h2>Corpus Verification Snapshot</h2>
+          <div id="home-snapshot" class="snapshot-grid">
+            <div class="stat-pill"><span class="stat-val" id="snap-attested">60</span><span class="stat-lbl">Published-Source Attested Words</span></div>
+            <div class="stat-pill"><span class="stat-val" id="snap-native">0</span><span class="stat-lbl">Native-Speaker Verified Words</span></div>
+            <div class="stat-pill"><span class="stat-val">4</span><span class="stat-lbl">Documented Regional Dialects</span></div>
+            <div class="stat-pill"><span class="stat-val">7</span><span class="stat-lbl">Documented Grammar Rules</span></div>
+          </div>
+          <p class="notice-banner">
+            <strong>Transparency Notice:</strong> Current records are attested from published linguistic sources and
+            await native-speaker verification. No songs, stories, or translations are fabricated.
+          </p>
+        </aside>
+      </div>
+
+      <section class="section-block">
+        <div class="section-head">
+          <h2>Language Preservation Mission</h2>
+          <p>Serving native speakers, students, educators, linguists, and cultural historians of Pangi Valley (~19,000 speakers, 2011 Census).</p>
+        </div>
+        <div class="card-grid cols-3">
+          <article class="card">
+            <h3>Authentic Provenance</h3>
+            <p>Every lexical record, proverb, and grammatical note traces to an identifiable source and license—keeping published-source records distinct from native-speaker verification.</p>
+          </article>
+          <article class="card">
+            <h3>Multiscript Respect</h3>
+            <p>Documents Pangwali across Devanagari, historical Takri (<code>U+11680–U+116CF</code>), and linguistic Romanization without fabricating unattested forms.</p>
+          </article>
+          <article class="card">
+            <h3>Community Stewardship</h3>
+            <p>Structured review queues allow native Pangwali speakers to validate entries, add Killar/Sach/Purthi/Dharwasi variants, and contribute consented recordings.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-block">
+        <div class="section-head row-between">
+          <div>
+            <h2>Featured Vocabulary</h2>
+            <p>Verified published-source entries from the core lexicon. Select any card to inspect full provenance.</p>
+          </div>
+          <a class="link-arrow" href="#dictionary" data-route="dictionary">Browse all 60 entries &rarr;</a>
+        </div>
+        <div id="featured-vocab" class="card-grid cols-4"></div>
+      </section>
+
+      <section class="section-block">
+        <div class="section-head">
+          <h2>Explore Language Resources</h2>
+        </div>
+        <div class="card-grid cols-3">
+          <a class="card card-link" href="#scripts" data-route="scripts">
+            <h3>Scripts &amp; Translation</h3>
+            <p>Convert Devanagari, Takri, and Romanization with diagnostic warnings, and query attested English/Hindi translations.</p>
+          </a>
+          <a class="card card-link" href="#dialects" data-route="dialects">
+            <h3>Dialect Discovery</h3>
+            <p>Explore Killar, Sach, Purthi, and Dharwasi profiles plus neighboring Western Pahari affinities.</p>
+          </a>
+          <a class="card card-link" href="#grammar" data-route="grammar">
+            <h3>Grammar &amp; Sentence Analysis</h3>
+            <p>Study documented phonology, fossilized vowel harmony, case markers, and analyze Pangwali tokens.</p>
+          </a>
+        </div>
+      </section>
+
+      <section class="section-block two-col">
+        <div class="card">
+          <h2>Literature &amp; Oral Heritage Preview</h2>
+          <p>
+            Browse cataloged cultural publications (<em>Manihelu</em>, <em>Baue Pyar</em>, <em>Tubari</em>,
+            <em>Introductory Pangwali Grammar</em>, and Grierson's <em>Linguistic Survey of India</em>),
+            Pangi festival traditions (<em>Jukaru</em>, <em>Phool Yatra</em>), and traditional <em>Ghurai</em> &amp; <em>Natti</em> heritage.
+          </p>
+          <a class="btn btn-secondary" href="#heritage" data-route="heritage">Open Heritage Library</a>
+        </div>
+        <div class="card">
+          <h2>Contribute &amp; Research</h2>
+          <p>
+            Native speakers can submit regional words, corrections, stories, and consented audio recordings.
+            Linguists can inspect audit metrics and source completeness on the Researcher Dashboard.
+          </p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="#contribute" data-route="contribute">Submit Contribution</a>
+            <a class="btn btn-ghost" href="#research" data-route="research">Open Research Dashboard</a>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- DICTIONARY EXPLORER -->
+    <section id="view-dictionary" class="view" data-view="dictionary">
+      <div class="section-head">
+        <h1>Dictionary Explorer</h1>
+        <p>Search Pangwali headwords, Devanagari, Takri, Romanization, English/Hindi/Urdu meanings, and orthographic variants.</p>
+      </div>
+
+      <form id="dict-filter-form" class="filter-panel" aria-label="Dictionary filters">
+        <div class="field-group grow">
+          <label for="dict-query">Search Query</label>
+          <input id="dict-query" type="search" placeholder="e.g. पोणि, water, poṇi, 𑚞𑚫𑚌𑚦𑚭𑚪𑚯, पाणि" />
+        </div>
+        <div class="field-group">
+          <label for="dict-scope">Search In</label>
+          <select id="dict-scope">
+            <option value="all">All fields</option>
+            <option value="headword">Headword</option>
+            <option value="devanagari">Devanagari</option>
+            <option value="takri">Takri</option>
+            <option value="romanization">Romanization</option>
+            <option value="english">English</option>
+            <option value="hindi">Hindi</option>
+            <option value="urdu">Urdu</option>
+            <option value="variants">Variants</option>
+          </select>
+        </div>
+        <div class="field-group">
+          <label for="dict-category">Category</label>
+          <select id="dict-category">
+            <option value="">All categories</option>
+          </select>
+        </div>
+        <div class="field-group">
+          <label for="dict-pos">Part of Speech</label>
+          <select id="dict-pos">
+            <option value="">All POS</option>
+            <option value="noun">Noun</option>
+            <option value="verb">Verb</option>
+            <option value="adjective">Adjective</option>
+            <option value="numeral">Numeral</option>
+            <option value="pronoun">Pronoun</option>
+            <option value="quantifier">Quantifier</option>
+            <option value="determiner">Determiner</option>
+            <option value="postposition">Postposition</option>
+            <option value="proper_noun">Proper Noun</option>
+          </select>
+        </div>
+        <div class="field-group">
+          <label for="dict-dialect">Dialect</label>
+          <select id="dict-dialect">
+            <option value="">All dialects</option>
+            <option value="general">General (unassigned)</option>
+            <option value="killar">Killar</option>
+            <option value="sach">Sach</option>
+            <option value="purthi">Purthi</option>
+            <option value="dharwasi">Dharwasi</option>
+          </select>
+        </div>
+        <div class="field-group checkbox-inline">
+          <label><input id="dict-exact" type="checkbox" /> Exact match</label>
+        </div>
+        <div class="field-group actions-end">
+          <button class="btn btn-primary" type="submit">Search</button>
+          <button id="dict-reset" class="btn btn-ghost" type="button">Reset</button>
+        </div>
+      </form>
+
+      <div class="dict-layout">
+        <div>
+          <p id="dict-count" class="muted"></p>
+          <div id="dict-results" class="card-grid cols-2"></div>
+        </div>
+        <aside id="dict-detail" class="detail-panel card" aria-label="Word details">
+          <h2>Word Details</h2>
+          <p class="muted">Select any dictionary entry to view scripts, meanings, variants, examples, sources, and verification status.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SCRIPT & TRANSLATION EXPLORER -->
+    <section id="view-scripts" class="view" data-view="scripts">
+      <div class="section-head">
+        <h1>Script &amp; Translation Explorer</h1>
+        <p>Convert across Devanagari, Takri, and Romanization via the Python engine, and retrieve attested translations without machine-translation fabrication.</p>
+      </div>
+
+      <div class="two-col">
+        <div class="card">
+          <h2>Multiscript Converter</h2>
+          <p class="muted">Attested dictionary spellings are returned verbatim; unattested conversions use transparent rules and never invent Takri from Roman text.</p>
+          <form id="script-form" class="stack-form">
+            <label for="script-input">Input Text</label>
+            <input id="script-input" type="text" value="पंगवाड़ी" required />
+            <div class="row-gap">
+              <div class="field-group grow">
+                <label for="script-target">Target Script</label>
+                <select id="script-target">
+                  <option value="takri">Takri (𑚞𑚫𑚌𑚦𑚭𑚪𑚯)</option>
+                  <option value="roman">Roman (IAST)</option>
+                  <option value="devanagari">Devanagari (पंगवाड़ी)</option>
+                </select>
+              </div>
+              <div class="field-group grow">
+                <label for="script-source">Source Script (optional)</label>
+                <select id="script-source">
+                  <option value="">Auto-detect</option>
+                  <option value="devanagari">Devanagari</option>
+                  <option value="takri">Takri</option>
+                  <option value="roman">Roman</option>
+                </select>
+              </div>
+            </div>
+            <button class="btn btn-primary" type="submit">Convert Script</button>
+          </form>
+          <div id="script-output" class="result-box" aria-live="polite"></div>
+        </div>
+
+        <div class="card">
+          <h2>Attested Translation Retrieval</h2>
+          <p class="muted">Retrieves verified corpus and lexical records only. Unattested inputs explicitly report unavailability.</p>
+          <form id="trans-form" class="stack-form">
+            <label for="trans-input">Text or Keyword</label>
+            <input id="trans-input" type="text" value="चोरे मन खदेड़ा" required />
+            <div class="row-gap">
+              <div class="field-group grow">
+                <label for="trans-target">Target Language</label>
+                <select id="trans-target">
+                  <option value="english">English</option>
+                  <option value="pangwali">Pangwali</option>
+                  <option value="hindi">Hindi</option>
+                  <option value="urdu">Urdu</option>
+                </select>
+              </div>
+              <div class="field-group grow">
+                <label for="trans-mode">Match Mode</label>
+                <select id="trans-mode">
+                  <option value="auto">Auto (Exact then Partial)</option>
+                  <option value="exact">Exact</option>
+                  <option value="partial">Partial</option>
+                </select>
+              </div>
+            </div>
+            <button class="btn btn-primary" type="submit">Retrieve Translation</button>
+          </form>
+          <div id="trans-output" class="result-box" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DIALECT EXPLORER -->
+    <section id="view-dialects" class="view" data-view="dialects">
+      <div class="section-head">
+        <h1>Dialect Explorer</h1>
+        <p>Documented Pangi Valley regional varieties and neighboring Western Pahari relationships.</p>
+      </div>
+      <div id="dialect-cards" class="card-grid cols-2"></div>
+
+      <div class="card section-block">
+        <h2>Compare Word Across Dialects</h2>
+        <p class="muted">General Pangwali records are kept distinct from dialect-specific evidence; missing dialect data is shown explicitly.</p>
+        <form id="dialect-compare-form" class="row-gap">
+          <input id="dialect-word" type="text" value="पोणि" placeholder="Enter Pangwali or English word" required />
+          <button class="btn btn-primary" type="submit">Compare Dialects</button>
+        </form>
+        <div id="dialect-compare-output" class="result-box"></div>
+      </div>
+
+      <div class="card section-block">
+        <h2>Related Neighboring Languages</h2>
+        <div id="neighbor-langs"></div>
+      </div>
+    </section>
+
+    <!-- GRAMMAR & LEARNING -->
+    <section id="view-grammar" class="view" data-view="grammar">
+      <div class="section-head">
+        <h1>Grammar &amp; Learning</h1>
+        <p>Documented structural, phonological, and morphological notes. All rules remain partial/structural overviews pending native-speaker paradigm validation.</p>
+      </div>
+
+      <div class="card section-block">
+        <h2>Interactive Pangwali Sentence Analyzer</h2>
+        <p class="muted">Tokenizes input against verified lexical stems and attested case markers (<code>बइ/bai</code>, <code>जुए/juē</code>, <code>बलि/bali</code>, <code>जे/jē</code>, <code>केआं/kēāṃ</code>, <code>पुटा/बुटा</code>).</p>
+        <form id="grammar-analyze-form" class="row-gap">
+          <input id="grammar-sentence" type="text" value="टन बइ लेउड़, खा कुतरे जंघ" required />
+          <button class="btn btn-primary" type="submit">Analyze Tokens</button>
+        </form>
+        <div id="grammar-analyze-output" class="result-box"></div>
+      </div>
+
+      <div id="grammar-rules-list" class="card-grid cols-2"></div>
+    </section>
+
+    <!-- LITERATURE & CULTURAL HERITAGE -->
+    <section id="view-heritage" class="view" data-view="heritage">
+      <div class="section-head">
+        <h1>Literature &amp; Cultural Heritage</h1>
+        <p>Strict separation between local verified excerpts, metadata-only external works, folklore idioms, cultural traditions, and uncollected song lyrics.</p>
+      </div>
+
+      <div class="subtabs" role="tablist" aria-label="Heritage sections">
+        <button class="subtab active" data-subtab="books" type="button">Digital Books</button>
+        <button class="subtab" data-subtab="works" type="button">Literary Works</button>
+        <button class="subtab" data-subtab="songs" type="button">Traditional Songs</button>
+        <button class="subtab" data-subtab="folklore" type="button">Proverbs &amp; Idioms</button>
+        <button class="subtab" data-subtab="culture" type="button">Festivals &amp; Traditions</button>
+        <button class="subtab" data-subtab="conversations" type="button">Conversations</button>
+      </div>
+
+      <div id="heritage-content" class="section-block"></div>
+    </section>
+
+    <!-- COMMUNITY CONTRIBUTION PORTAL -->
+    <section id="view-contribute" class="view" data-view="contribute">
+      <div class="section-head">
+        <h1>Community Contribution Portal</h1>
+        <p>Submit vocabulary, corrections, regional variants, pronunciation metadata, conversations, or oral heritage. All submissions require explicit consent and enter the review queue (never auto-verified).</p>
+      </div>
+
+      <div class="two-col">
+        <form id="contrib-form" class="card stack-form">
+          <h2>Submit Contribution</h2>
+          <label for="contrib-type">Contribution Type</label>
+          <select id="contrib-type">
+            <option value="vocabulary">New Vocabulary</option>
+            <option value="correction">Dictionary Correction</option>
+            <option value="regional_variant">Regional Dialect Variant</option>
+            <option value="pronunciation">Pronunciation Recording Metadata</option>
+            <option value="conversation">Everyday Conversation</option>
+            <option value="folk_story">Folk Story</option>
+            <option value="traditional_song">Traditional Song</option>
+            <option value="oral_history">Oral History</option>
+          </select>
+
+          <div id="contrib-dynamic-fields" class="stack-form"></div>
+
+          <label for="contrib-dialect">Regional Dialect</label>
+          <select id="contrib-dialect">
+            <option value="general">General / Unspecified</option>
+            <option value="killar">Killar</option>
+            <option value="sach">Sach</option>
+            <option value="purthi">Purthi</option>
+            <option value="dharwasi">Dharwasi</option>
+          </select>
+
+          <label for="contrib-name">Contributor Name (attribution stored privately for review)</label>
+          <input id="contrib-name" type="text" required placeholder="Your name or community attribution" />
+
+          <label class="checkbox-inline">
+            <input id="contrib-native" type="checkbox" /> I am a native Pangwali speaker
+          </label>
+
+          <label for="contrib-source">Source / Collection Context</label>
+          <input id="contrib-source" type="text" required placeholder="e.g. Spoken family usage in Killar / Field recording" />
+
+          <label for="contrib-license">License</label>
+          <select id="contrib-license">
+            <option value="CC BY-SA 4.0">CC BY-SA 4.0</option>
+            <option value="CC BY 4.0">CC BY 4.0</option>
+            <option value="CC0 1.0">CC0 1.0 (Public Domain Dedication)</option>
+          </select>
+
+          <label class="checkbox-inline">
+            <input id="contrib-consent" type="checkbox" required />
+            I grant explicit consent for PangwaliLang to store and review this contribution under the selected license.
+          </label>
+
+          <button class="btn btn-primary" type="submit">Submit for Review</button>
+          <div id="contrib-result" class="result-box" aria-live="polite"></div>
+        </form>
+
+        <aside class="card">
+          <h2>Public Queue Summary</h2>
+          <p class="muted">Individual contributor names and locations are hidden from public endpoints for privacy.</p>
+          <div id="contrib-public-summary"></div>
+          <h3>Verification Policy</h3>
+          <ul class="clean-list">
+            <li>Submissions begin as <code>community_submitted</code> with <code>native_speaker_verified: false</code>.</li>
+            <li>Only authenticated reviewers with <code>is_native_speaker: true</code> may mark records <code>verified</code>.</li>
+            <li>Synthetic audio or unattributed material is rejected.</li>
+          </ul>
+          <hr />
+          <h3>Track Submission Status &amp; Feedback</h3>
+          <form id="status-lookup-form" class="row-gap">
+            <input id="status-sub-id" type="text" placeholder="e.g. SUB-00001" required />
+            <button class="btn btn-secondary" type="submit">Check Status</button>
+          </form>
+          <div id="status-lookup-out" class="result-box"></div>
+          <h3>Contributor Registration (Privacy Controlled)</h3>
+          <form id="register-contrib-form" class="stack-form">
+            <input id="reg-handle" type="text" placeholder="Display handle" required />
+            <select id="reg-privacy">
+              <option value="pseudonymous">Pseudonymous (ID shown publicly)</option>
+              <option value="anonymous">Anonymous</option>
+              <option value="public_attribution">Public attribution</option>
+            </select>
+            <label class="checkbox-inline"><input id="reg-native" type="checkbox" /> Native Pangwali speaker</label>
+            <button class="btn btn-ghost" type="submit">Register Contributor</button>
+          </form>
+          <div id="reg-contrib-out" class="result-box"></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- RESEARCHER DASHBOARD -->
+    <section id="view-research" class="view" data-view="research">
+      <div class="section-head">
+        <h1>Researcher Dashboard</h1>
+        <p>Live corpus analytics separating published-source-attested records from native-speaker-verified records and highlighting remaining research gaps.</p>
+      </div>
+
+      <div id="research-metrics" class="card-grid cols-3"></div>
+      <div id="research-details" class="two-col section-block"></div>
+
+      <div class="card section-block">
+        <h2>Authenticated Researcher Review Workspace</h2>
+        <p class="muted">Enter your Researcher Bearer token (printed by <code>pangwalilang serve</code> or set via <code>PANGWALILANG_RESEARCHER_TOKEN</code>) to inspect full community queues and record reviews.</p>
+        <form id="research-auth-form" class="row-gap">
+          <input id="research-token" type="password" placeholder="Bearer token" required />
+          <button class="btn btn-primary" type="submit">Load Private Queues</button>
+        </form>
+        <div id="research-private-output" class="result-box"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>PangwaliLang</strong> — Digital Preservation &amp; Research Platform for Pangwali (<code>pgg</code>).
+        <p class="muted">Code: MIT License. Linguistic records carry per-source attribution and licenses.</p>
+      </div>
+      <nav aria-label="Footer navigation">
+        <a href="#dictionary" data-route="dictionary">Dictionary</a>
+        <a href="#dialects" data-route="dialects">Dialects</a>
+        <a href="#heritage" data-route="heritage">Heritage</a>
+        <a href="#contribute" data-route="contribute">Contribute</a>
+        <a href="#research" data-route="research">Research</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

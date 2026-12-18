@@ -6,7 +6,7 @@ from pathlib import Path
 from typing import Any
 
 from pangwalilang.dictionary import PangwaliDictionary
-from pangwalilang.storage import default_data_dir, load_json
+from pangwalilang.storage import default_data_dir, load_json_optional
 
 
 class VocabularyManager:
@@ -15,8 +15,8 @@ class VocabularyManager:
     def __init__(self, data_dir: Path | None = None, dictionary: PangwaliDictionary | None = None) -> None:
         self.data_dir = data_dir or default_data_dir()
         self.dictionary = dictionary or PangwaliDictionary(data_dir=self.data_dir)
-        self._categories: list[dict[str, Any]] = load_json(
-            self.data_dir / "metadata" / "categories.json"
+        self._categories: list[dict[str, Any]] = load_json_optional(
+            self.data_dir / "metadata" / "categories.json", {"categories": []}
         ).get("categories", [])
 
     def list_categories(self) -> list[dict[str, Any]]:

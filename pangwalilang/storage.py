@@ -3,11 +3,20 @@
 from __future__ import annotations
 
 import json
+import logging
 import os
 import sqlite3
 import sys
 from pathlib import Path
 from typing import Any
+
+logger = logging.getLogger("pangwalilang.storage")
+_JSON_CACHE: dict[tuple[str, int], Any] = {}
+
+
+def clear_cache() -> None:
+    """Clear the in-memory JSON file cache."""
+    _JSON_CACHE.clear()
 
 
 def default_data_dir() -> Path:
@@ -27,18 +36,39 @@ def default_data_dir() -> Path:
     return repo_data
 
 
-def load_json(path: Path) -> Any:
-    """Read and parse a UTF-8 JSON file."""
+def load_json(path: Path, *, use_cache: bool = True) -> Any:
+    """Read and parse a UTF-8 JSON file, optionally caching by file modification time."""
+    resolved = str(path.resolve())
+    if use_cache:
+        mtime_ns = path.stat().st_mtime_ns
+        key = (resolved, mtime_ns)
+        if key in _JSON_CACHE:
+            return _JSON_CACHE[key]
+        with path.open("r", encoding="utf-8") as fh:
+            data = json.load(fh)
+        _JSON_CACHE[key] = data
+        logger.debug("Loaded and cached JSON dataset: %s", resolved)
+        return data
     with path.open("r", encoding="utf-8") as fh:
         return json.load(fh)
 
 
+def load_json_optional(path: Path, default: Any = None, *, use_cache: bool = True) -> Any:
+    """Read a JSON file if it exists, returning a copy of default when missing (supports empty datasets)."""
+    if not path.exists():
+        return {} if default is None else default
+    return load_json(path, use_cache=use_cache)
+
+
 def write_json(path: Path, payload: Any) -> None:
-    """Write a UTF-8 JSON file with readable indentation."""
+    """Write a UTF-8 JSON file with readable indentation and invalidate stale cache."""
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", encoding="utf-8") as fh:
         json.dump(payload, fh, ensure_ascii=False, indent=2)
         fh.write("\n")
+    resolved = str(path.resolve())
+    for key in [k for k in _JSON_CACHE if k[0] == resolved]:
+        _JSON_CACHE.pop(key, None)
 
 
 def load_jsonl(path: Path) -> list[dict[str, Any]]:

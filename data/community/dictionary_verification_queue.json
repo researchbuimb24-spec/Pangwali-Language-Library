@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "collection": "Pangwali Dictionary Native-Speaker Verification Queue",
+    "policy": "Records native-speaker reviews of published-source-attested entries without automatically promoting entries to native_speaker_verified.",
+    "required_fields": [
+      "entry_id",
+      "original_headword",
+      "native_pronunciation",
+      "meaning_confirmation",
+      "alternative_meanings",
+      "regional_variety",
+      "example_sentences",
+      "native_speaker_reviewer",
+      "verification_date",
+      "review_comments"
+    ]
+  },
+  "verifications": []
+}

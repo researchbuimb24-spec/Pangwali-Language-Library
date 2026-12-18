@@ -1,4 +1,5 @@
 recursive-include data *
 recursive-include docs *
 recursive-include examples *
+recursive-include pangwalilang/web *
 include README.md LICENSE CONTRIBUTING.md

@@ -5,7 +5,7 @@ from __future__ import annotations
 from pathlib import Path
 from typing import Any
 
-from pangwalilang.storage import default_data_dir, load_json
+from pangwalilang.storage import default_data_dir, load_json, load_json_optional
 from pangwalilang.validation import compute_sha256
 
 
@@ -15,7 +15,7 @@ class BookLibrary:
     def __init__(self, data_dir: Path | None = None) -> None:
         self.data_dir = data_dir or default_data_dir()
         self._catalog_path = self.data_dir / "books" / "catalog.json"
-        self._catalog: list[dict[str, Any]] = load_json(self._catalog_path).get("books", [])
+        self._catalog: list[dict[str, Any]] = load_json_optional(self._catalog_path, {"books": []}).get("books", [])
 
     def list_books(self, category: str | None = None, local_only: bool = False) -> list[dict[str, Any]]:
         """List cataloged books, optionally filtered by category or local full/excerpt text availability."""

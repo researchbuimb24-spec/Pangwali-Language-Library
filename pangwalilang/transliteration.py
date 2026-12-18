@@ -144,27 +144,72 @@ def normalize_text(text: str) -> str:
     return " ".join(unicodedata.normalize("NFC", text).strip().split())
 
 
-def devanagari_to_takri(text: str) -> str:
-    """Convert Devanagari text to Unicode Takri using verified character correspondences."""
+def devanagari_to_takri_with_diagnostics(text: str) -> tuple[str, list[str], list[str]]:
+    """Convert Devanagari to Takri while tracking unmapped/approximate characters."""
     norm = normalize_text(text)
     for src, dst in DEVA_TO_TAKRI_MULTI:
         norm = norm.replace(src, dst)
-    return "".join(DEVA_TO_TAKRI_CHAR.get(ch, ch) for ch in norm)
+    out: list[str] = []
+    unsupported: list[str] = []
+    warnings: list[str] = []
+    for ch in norm:
+        if ch in DEVA_TO_TAKRI_CHAR:
+            out.append(DEVA_TO_TAKRI_CHAR[ch])
+        else:
+            out.append(ch)
+            if not ch.isspace() and ch not in "-.,;:!?()[]/'\"।॥":
+                if ch not in unsupported:
+                    unsupported.append(ch)
+    if unsupported:
+        warnings.append(
+            f"Preserved {len(unsupported)} unmapped character(s) without standard Takri mapping: {unsupported}"
+        )
+    if "ँ" in normalize_text(text):
+        warnings.append("Devanagari candrabindu (ँ) mapped approximately to Takri anusvara (𑚫).")
+    return "".join(out), unsupported, warnings
+
+
+def devanagari_to_takri(text: str) -> str:
+    """Convert Devanagari text to Unicode Takri using verified character correspondences."""
+    converted, _, _ = devanagari_to_takri_with_diagnostics(text)
+    return converted
+
+
+def takri_to_devanagari_with_diagnostics(text: str) -> tuple[str, list[str], list[str]]:
+    """Convert Takri to Devanagari while tracking unsupported characters."""
+    norm = normalize_text(text)
+    out: list[str] = []
+    unsupported: list[str] = []
+    warnings: list[str] = []
+    for ch in norm:
+        if ch in TAKRI_TO_DEVA_CHAR:
+            out.append(TAKRI_TO_DEVA_CHAR[ch])
+        else:
+            out.append(ch)
+            if not ch.isspace() and ch not in "-.,;:!?()[]/'\"।॥":
+                if ch not in unsupported:
+                    unsupported.append(ch)
+    if unsupported:
+        warnings.append(f"Preserved {len(unsupported)} unmapped Takri/other character(s): {unsupported}")
+    return "".join(out), unsupported, warnings
 
 
 def takri_to_devanagari(text: str) -> str:
     """Convert Unicode Takri text to Devanagari."""
-    norm = normalize_text(text)
-    return "".join(TAKRI_TO_DEVA_CHAR.get(ch, ch) for ch in norm)
+    converted, _, _ = takri_to_devanagari_with_diagnostics(text)
+    return converted
 
 
-def devanagari_to_roman(text: str) -> str:
-    """Transliterate Devanagari Pangwali text to IAST-style Romanization."""
+def devanagari_to_roman_with_diagnostics(text: str) -> tuple[str, list[str], list[str]]:
+    """Transliterate Devanagari to IAST-style Romanization with approximation diagnostics."""
     norm = normalize_text(text)
-    # Handle decomposed nukta forms like ड + ़ -> ड़
     norm = norm.replace("\u0921\u093C", "ड़").replace("\u0922\u093C", "ढ़")
 
     out: list[str] = []
+    unsupported: list[str] = []
+    warnings: list[str] = [
+        "Rule-based Romanization applies a word-final schwa-deletion heuristic and may differ from native pronunciation."
+    ]
     n = len(norm)
     i = 0
     while i < n:
@@ -182,7 +227,6 @@ def devanagari_to_roman(text: str) -> str:
                 out.append(base + DEVA_MATRAS[nxt])
                 i += 2
             else:
-                # Word-final schwa deletion heuristic for modern Devanagari orthography
                 is_word_end = i + 1 >= n or norm[i + 1].isspace() or norm[i + 1] in ",.;:!?।॥"
                 out.append(base if is_word_end else base + "a")
                 i += 1
@@ -197,5 +241,16 @@ def devanagari_to_roman(text: str) -> str:
             i += 1
         else:
             out.append(ch)
+            if not ch.isspace() and ch not in "-.,;:!?()[]/'\"":
+                if ch not in unsupported:
+                    unsupported.append(ch)
             i += 1
-    return "".join(out)
+    if unsupported:
+        warnings.append(f"Preserved {len(unsupported)} unmapped character(s) unchanged: {unsupported}")
+    return "".join(out), unsupported, warnings
+
+
+def devanagari_to_roman(text: str) -> str:
+    """Transliterate Devanagari Pangwali text to IAST-style Romanization."""
+    converted, _, _ = devanagari_to_roman_with_diagnostics(text)
+    return converted

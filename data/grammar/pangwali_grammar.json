@@ -20,8 +20,10 @@
         {"pangwali": "ठनु", "romanization": "ṭhanu", "note": "Aspirated retroflex stop /ʈʰ/"}
       ],
       "completeness": "partial_verified",
-      "source": ["SRC-WIKI-PANGWALI", "SRC-WIKT-SWADESH"],
-      "verification_status": "verified"
+      "source": ["SRC-WIKI-PANGWALI", "SRC-WIKT-SWADESH", "SRC-NAYAK-PHON-2010"],
+      "verification_status": "verified",
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false
     },
     {
       "rule_id": "GRAM-PHON-VOWEL",
@@ -37,8 +39,10 @@
         {"pangwali": "पोणि / पाणि", "romanization": "poṇi / pāṇi", "note": "Water; variation in rounded/unrounded vowel quality"}
       ],
       "completeness": "verified_overview",
-      "source": ["SRC-WIKI-PANGWALI"],
-      "verification_status": "verified"
+      "source": ["SRC-WIKI-PANGWALI", "SRC-NAYAK-PHON-2010"],
+      "verification_status": "verified",
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false
     },
     {
       "rule_id": "GRAM-MORPH-NOUN",
@@ -50,8 +54,10 @@
         {"pangwali": "बुट्टा", "romanization": "buṭṭā", "note": "Tree (noun)"}
       ],
       "completeness": "structural_overview",
-      "source": ["SRC-WIKI-PANGWALI", "SRC-NAYAK-2011"],
-      "verification_status": "verified"
+      "source": ["SRC-WIKI-PANGWALI", "SRC-NAYAK-2011", "SRC-NAYAK-GRAM-2010"],
+      "verification_status": "verified",
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false
     },
     {
       "rule_id": "GRAM-MORPH-CASE",
@@ -82,7 +88,9 @@
       ],
       "completeness": "verified_partial_paradigm",
       "source": ["SRC-WIKI-PANGWALI", "SRC-MANIHELU"],
-      "verification_status": "verified"
+      "verification_status": "verified",
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false
     },
     {
       "rule_id": "GRAM-MORPH-PRON",
@@ -100,7 +108,9 @@
       ],
       "completeness": "partial_paradigm",
       "source": ["SRC-WIKT-SWADESH", "SRC-NAYAK-2011"],
-      "verification_status": "verified"
+      "verification_status": "verified",
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false
     },
     {
       "rule_id": "GRAM-MORPH-VERB",
@@ -112,14 +122,19 @@
         {"devanagari": "पी", "romanization": "pī", "meaning": "drink"},
         {"devanagari": "उंघ", "romanization": "uṅgh", "meaning": "sleep"},
         {"devanagari": "मर", "romanization": "mar", "meaning": "die"},
-        {"devanagari": "ए / अइ / आ", "romanization": "e / ai / ā", "meaning": "come"}
+        {"devanagari": "ए / अइ / आ", "romanization": "e / ai / ā", "meaning": "come"},
+        {"devanagari": "मार", "romanization": "mār", "meaning": "kill"},
+        {"devanagari": "हन्ठ", "romanization": "hanṭh", "meaning": "walk"},
+        {"devanagari": "हेर", "romanization": "her", "meaning": "bite"}
       ],
       "examples": [
         {"pangwali": "खा कुतरे जंघ", "romanization": "khā kutre jaṅgh", "note": "Attested Manihelu clause containing verb stem खा (khā)"}
       ],
       "completeness": "structural_overview_pending_full_conjugations",
-      "source": ["SRC-WIKT-SWADESH", "SRC-NAYAK-2011", "SRC-MANIHELU"],
-      "verification_status": "verified"
+      "source": ["SRC-WIKT-SWADESH", "SRC-NAYAK-2011", "SRC-NAYAK-GRAM-2010", "SRC-MANIHELU"],
+      "verification_status": "verified",
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false
     },
     {
       "rule_id": "GRAM-SYN-SOV",
@@ -128,8 +143,10 @@
       "summary": "Pangwali follows canonical Indo-Aryan Subject-Object-Verb (SOV) word order with postpositional noun phrases and pre-nominal modifiers.",
       "examples": [],
       "completeness": "structural_overview",
-      "source": ["SRC-NAYAK-2011"],
-      "verification_status": "verified"
+      "source": ["SRC-NAYAK-2011", "SRC-NAYAK-GRAM-2010"],
+      "verification_status": "verified",
+      "verification_tier": "published_source_attested",
+      "native_speaker_verified": false
     }
   ]
 }
